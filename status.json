@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-13 16:17:54 UTC",
- "generated_unix": 1797178674,
+ "generated": "2026-12-13 16:27:58 UTC",
+ "generated_unix": 1797179278,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -247,46 +247,6 @@
    "rank_group": "stopped/failed"
   },
   {
-   "id": "DC",
-   "label": "DC  e12e #80 FAST, HIGH RISK graded 13 Dec: 90d +35 pct, 30d +86 pct, fall 36 pct; BACK FROM THE BENCH: traded again",
-   "name": "e12e #80 FAST, HIGH RISK graded 13 Dec: 90d +35 pct, 30d +86 pct, fall 36 pct; BACK FROM THE BENCH: traded again (practice, like live)",
-   "service": "practice-e12e-live",
-   "service_state": "inactive",
-   "service_up": false,
-   "service_enabled": false,
-   "leader": "0xe12ee5a167f79b6a70254766ecf1fed92e76b09c",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": false,
-   "last_update": null,
-   "age_s": null,
-   "stale": true,
-   "note": "no numbers yet (starting up)",
-   "rank": 13,
-   "rank_group": "stopped/failed"
-  },
-  {
-   "id": "DD",
-   "label": "DD  222a #119 near miss graded 13 Dec: 90d +56 pct, 30d +32 pct, fall 14 pct; misses: 90 days +56% (needs 60%+); BACK FROM THE BENCH: traded again",
-   "name": "222a #119 near miss graded 13 Dec: 90d +56 pct, 30d +32 pct, fall 14 pct; misses: 90 days +56% (needs 60%+); BACK FROM THE BENCH: traded again (practice, like live)",
-   "service": "practice-222a-live",
-   "service_state": "inactive",
-   "service_up": false,
-   "service_enabled": false,
-   "leader": "0x222a227a5dc77c643e836556e573cb266998a870",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": false,
-   "last_update": null,
-   "age_s": null,
-   "stale": true,
-   "note": "no numbers yet (starting up)",
-   "rank": 14,
-   "rank_group": "stopped/failed"
-  },
-  {
    "id": "DE",
    "label": "DE  e653 #18 FAST, HIGH RISK graded 13 Dec: 90d +263 pct, 30d +267 pct, fall 54 pct; BACK FROM THE BENCH: traded again",
    "name": "e653 #18 FAST, HIGH RISK graded 13 Dec: 90d +263 pct, 30d +267 pct, fall 54 pct; BACK FROM THE BENCH: traded again (practice, like live)",
@@ -303,7 +263,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 15,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -319,14 +279,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-13 16:17:37",
-   "last_update_unix": 1797178657,
+   "last_update": "2026-12-13 16:27:52",
+   "last_update_unix": 1797179272,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 4494.77,
-   "profit_usd": -5505.23,
-   "profit_pct": -55.052,
+   "equity": 4512.31,
+   "profit_usd": -5487.69,
+   "profit_pct": -54.877,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -337,8 +297,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14072.22,
-     "upnl": -520.76,
+     "usd": 14054.68,
+     "upnl": -503.22,
      "leverage": null
     }
    ],
@@ -349,14 +309,26 @@
    "rank_group": "trading",
    "max_drawdown_pct": 64.8,
    "waiting_orders": 0,
-   "rank": 16
+   "rank": 14
   }
  ],
  "rotation": {
   "last_run": "2026-12-13T03:03:32Z",
   "ok": true,
-  "copies": 15,
+  "copies": 13,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DC",
+    "leader": "0xe12ee5a167f79b6a70254766ecf1fed92e76b09c",
+    "reason": "idle: this copy made no trade for 12+ hours (the trader's trades are too small to copy, or he is waiting)"
+   },
+   {
+    "action": "removed",
+    "copy": "DD",
+    "leader": "0x222a227a5dc77c643e836556e573cb266998a870",
+    "reason": "idle: the trader made no trade for 12+ hours"
+   },
    {
     "action": "added",
     "copy": "DE",
@@ -393,5 +365,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-13T16:18:10Z"
+ "pushed_at": "2026-12-13T16:28:10Z"
 }
