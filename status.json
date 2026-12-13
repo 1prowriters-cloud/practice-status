@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-13 21:57:42 UTC",
- "generated_unix": 1797199062,
+ "generated": "2026-12-13 22:07:48 UTC",
+ "generated_unix": 1797199668,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -259,14 +259,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-13 21:57:18",
-   "last_update_unix": 1797199038,
+   "last_update": "2026-12-13 22:07:33",
+   "last_update_unix": 1797199653,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 4449.17,
-   "profit_usd": -5550.83,
-   "profit_pct": -55.508,
+   "equity": 4455.02,
+   "profit_usd": -5544.98,
+   "profit_pct": -55.45,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -277,8 +277,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14117.82,
-     "upnl": -566.36,
+     "usd": 14111.97,
+     "upnl": -560.51,
      "leverage": null
     }
    ],
@@ -351,5 +351,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-13T21:58:40Z"
+ "pushed_at": "2026-12-13T22:08:41Z"
 }
