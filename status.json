@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-13 23:18:26 UTC",
- "generated_unix": 1797203906,
+ "generated": "2026-12-13 23:28:34 UTC",
+ "generated_unix": 1797204514,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -259,8 +259,8 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-13 23:18:14",
-   "last_update_unix": 1797203894,
+   "last_update": "2026-12-13 23:28:29",
+   "last_update_unix": 1797204509,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
@@ -351,5 +351,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-13T23:18:42Z"
+ "pushed_at": "2026-12-13T23:28:42Z"
 }
