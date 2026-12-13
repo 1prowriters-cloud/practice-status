@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-13 18:17:55 UTC",
- "generated_unix": 1797185875,
+ "generated": "2026-12-13 18:27:53 UTC",
+ "generated_unix": 1797186473,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -247,26 +247,6 @@
    "rank_group": "stopped/failed"
   },
   {
-   "id": "DE",
-   "label": "DE  e653 #18 FAST, HIGH RISK graded 13 Dec: 90d +263 pct, 30d +267 pct, fall 54 pct; BACK FROM THE BENCH: traded again",
-   "name": "e653 #18 FAST, HIGH RISK graded 13 Dec: 90d +263 pct, 30d +267 pct, fall 54 pct; BACK FROM THE BENCH: traded again (practice, like live)",
-   "service": "practice-e653-live",
-   "service_state": "inactive",
-   "service_up": false,
-   "service_enabled": false,
-   "leader": "0xe65377827278dd21ddd365eb217812741d31e6d2",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": false,
-   "last_update": null,
-   "age_s": null,
-   "stale": true,
-   "note": "no numbers yet (starting up)",
-   "rank": 13,
-   "rank_group": "stopped/failed"
-  },
-  {
    "id": "E3",
    "copy": "E3",
    "label": "Eagle replay \u00b7 Dec 1 exits checked retrospectively \u00b7 USDT \u00b7 3x per coin \u00b7 verify positions on Binance",
@@ -279,14 +259,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-13 18:17:35",
-   "last_update_unix": 1797185855,
+   "last_update": "2026-12-13 18:27:51",
+   "last_update_unix": 1797186471,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 4486.59,
-   "profit_usd": -5513.41,
-   "profit_pct": -55.134,
+   "equity": 4484.25,
+   "profit_usd": -5515.75,
+   "profit_pct": -55.158,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -297,8 +277,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14080.4,
-     "upnl": -528.94,
+     "usd": 14082.74,
+     "upnl": -531.28,
      "leverage": null
     }
    ],
@@ -309,14 +289,20 @@
    "rank_group": "trading",
    "max_drawdown_pct": 64.8,
    "waiting_orders": 0,
-   "rank": 14
+   "rank": 13
   }
  ],
  "rotation": {
   "last_run": "2026-12-13T03:03:32Z",
   "ok": true,
-  "copies": 13,
+  "copies": 12,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DE",
+    "leader": "0xe65377827278dd21ddd365eb217812741d31e6d2",
+    "reason": "idle: this copy made no trade for 12+ hours (the trader's trades are too small to copy, or he is waiting)"
+   },
    {
     "action": "removed",
     "copy": "DC",
@@ -365,5 +351,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-13T18:18:20Z"
+ "pushed_at": "2026-12-13T18:28:20Z"
 }
