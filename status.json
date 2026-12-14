@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-14 19:29:52 UTC",
- "generated_unix": 1797276592,
+ "generated": "2026-12-14 19:39:57 UTC",
+ "generated_unix": 1797277197,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-14 19:29:52",
-   "last_update_unix": 1797276592,
-   "age_s": 0,
+   "last_update": "2026-12-14 19:39:52",
+   "last_update_unix": 1797277192,
+   "age_s": 5,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 997.5,
-   "profit_usd": -2.5,
-   "profit_pct": -0.25,
+   "equity": 999.0,
+   "profit_usd": -1.0,
+   "profit_pct": -0.1,
    "fees_paid": 0.7067,
    "realized": -0.8249,
    "gross_usd": 343.0,
@@ -57,7 +57,7 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 0.25,
+   "drawdown_now_pct": 0.1,
    "max_drawdown_pct": 0.32,
    "passed_25": null,
    "rank": 1,
@@ -316,14 +316,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-14 19:29:28",
-   "last_update_unix": 1797276568,
+   "last_update": "2026-12-14 19:39:47",
+   "last_update_unix": 1797277187,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 3521.94,
-   "profit_usd": -6478.06,
-   "profit_pct": -64.781,
+   "equity": 3397.99,
+   "profit_usd": -6602.01,
+   "profit_pct": -66.02,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -334,8 +334,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 15045.06,
-     "upnl": -1493.59,
+     "usd": 15169.0,
+     "upnl": -1617.54,
      "leverage": null
     }
    ],
@@ -344,7 +344,7 @@
     "Historical correction. Forward result unverified."
    ],
    "rank_group": "trading",
-   "max_drawdown_pct": 70.9,
+   "max_drawdown_pct": 71.4,
    "waiting_orders": 0,
    "rank": 14
   }
@@ -383,5 +383,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-14T19:30:19Z"
+ "pushed_at": "2026-12-14T19:40:20Z"
 }
