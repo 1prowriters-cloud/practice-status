@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-14 14:49:05 UTC",
- "generated_unix": 1797259745,
+ "generated": "2026-12-14 14:59:10 UTC",
+ "generated_unix": 1797260350,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -259,14 +259,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-14 14:48:48",
-   "last_update_unix": 1797259728,
+   "last_update": "2026-12-14 14:59:06",
+   "last_update_unix": 1797260346,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 4009.52,
-   "profit_usd": -5990.48,
-   "profit_pct": -59.905,
+   "equity": 4017.71,
+   "profit_usd": -5982.29,
+   "profit_pct": -59.823,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -277,8 +277,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14557.47,
-     "upnl": -1006.01,
+     "usd": 14549.28,
+     "upnl": -997.82,
      "leverage": null
     }
    ],
@@ -287,7 +287,7 @@
     "Historical correction. Forward result unverified."
    ],
    "rank_group": "trading",
-   "max_drawdown_pct": 66.2,
+   "max_drawdown_pct": 68.0,
    "waiting_orders": 0,
    "rank": 13
   }
@@ -319,5 +319,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-14T14:50:01Z"
+ "pushed_at": "2026-12-14T15:00:01Z"
 }
