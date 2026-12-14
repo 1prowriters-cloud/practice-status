@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-14 20:10:14 UTC",
- "generated_unix": 1797279014,
+ "generated": "2026-12-14 20:20:18 UTC",
+ "generated_unix": 1797279618,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-14 20:10:11",
-   "last_update_unix": 1797279011,
-   "age_s": 3,
+   "last_update": "2026-12-14 20:20:17",
+   "last_update_unix": 1797279617,
+   "age_s": 1,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 999.01,
-   "profit_usd": -0.99,
-   "profit_pct": -0.099,
+   "equity": 997.49,
+   "profit_usd": -2.51,
+   "profit_pct": -0.251,
    "fees_paid": 0.7067,
    "realized": -0.8249,
    "gross_usd": 343.0,
@@ -52,12 +52,12 @@
      "leverage": 5
     }
    ],
-   "sync_status": "degraded: leader unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.23,
-   "drawdown_now_pct": 0.12,
+   "drawdown_now_pct": 0.27,
    "max_drawdown_pct": 0.32,
    "passed_25": null,
    "rank": 1,
@@ -316,14 +316,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-14 20:10:04",
-   "last_update_unix": 1797279004,
+   "last_update": "2026-12-14 20:19:51",
+   "last_update_unix": 1797279591,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 3624.83,
-   "profit_usd": -6375.17,
-   "profit_pct": -63.752,
+   "equity": 3675.11,
+   "profit_usd": -6324.89,
+   "profit_pct": -63.249,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -334,8 +334,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14942.16,
-     "upnl": -1390.7,
+     "usd": 14891.88,
+     "upnl": -1340.42,
      "leverage": null
     }
    ],
@@ -383,5 +383,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-14T20:10:21Z"
+ "pushed_at": "2026-12-14T20:20:22Z"
 }
