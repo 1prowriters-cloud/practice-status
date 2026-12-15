@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-15 03:20:36 UTC",
- "generated_unix": 1797304836,
+ "generated": "2026-12-15 03:30:55 UTC",
+ "generated_unix": 1797305455,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-15 03:20:35",
-   "last_update_unix": 1797304835,
-   "age_s": 1,
+   "last_update": "2026-12-15 03:30:46",
+   "last_update_unix": 1797305446,
+   "age_s": 9,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 992.0,
-   "profit_usd": -8.0,
-   "profit_pct": -0.8,
+   "equity": 995.84,
+   "profit_usd": -4.16,
+   "profit_pct": -0.416,
    "fees_paid": 1.0594,
    "realized": -8.7735,
    "gross_usd": 822.39,
@@ -59,16 +59,100 @@
      "leverage": 5
     }
    ],
-   "sync_status": "ok",
+   "sync_status": "degraded: leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.23,
-   "drawdown_now_pct": 0.82,
+   "drawdown_now_pct": 0.44,
    "max_drawdown_pct": 1.55,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
+  },
+  {
+   "id": "DD",
+   "label": "DD  0ea8 #15 FAST, HIGH RISK graded 15 Dec: 90d ?, 30d +340 pct, fall 53 pct; BACK FROM THE BENCH: traded again",
+   "name": "0ea8 #15 FAST, HIGH RISK graded 15 Dec: 90d ?, 30d +340 pct, fall 53 pct; BACK FROM THE BENCH: traded again (practice, like live)",
+   "service": "practice-0ea8-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0x0ea82ecc7d0d498001a6fe03c9364750e538961a",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-15 03:30:50",
+   "last_update_unix": 1797305450,
+   "age_s": 5,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "ok",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 2,
+   "rank_group": "not started"
+  },
+  {
+   "id": "DE",
+   "label": "DE  6d34 #26 FAST, HIGH RISK graded 15 Dec: 90d +66 pct, 30d +177 pct, fall 74 pct; BACK FROM THE BENCH: traded again",
+   "name": "6d34 #26 FAST, HIGH RISK graded 15 Dec: 90d +66 pct, 30d +177 pct, fall 74 pct; BACK FROM THE BENCH: traded again (practice, like live)",
+   "service": "practice-6d34-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0x6d34f2cecebd1afb2f036de57eec3f47feabe50f",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-15 03:30:50",
+   "last_update_unix": 1797305450,
+   "age_s": 5,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "degraded: leader unavailable",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 3,
+   "rank_group": "not started"
   },
   {
    "id": "DN",
@@ -87,7 +171,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 2,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -107,7 +191,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -127,7 +211,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -147,7 +231,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -167,7 +251,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -187,7 +271,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -207,7 +291,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -227,7 +311,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -247,7 +331,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -267,7 +351,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -287,7 +371,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 14,
    "rank_group": "stopped/failed"
   },
   {
@@ -307,7 +391,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 15,
    "rank_group": "stopped/failed"
   },
   {
@@ -323,14 +407,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-15 03:20:35",
-   "last_update_unix": 1797304835,
+   "last_update": "2026-12-15 03:30:54",
+   "last_update_unix": 1797305454,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 3905.46,
-   "profit_usd": -6094.54,
-   "profit_pct": -60.945,
+   "equity": 3908.97,
+   "profit_usd": -6091.03,
+   "profit_pct": -60.91,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -341,8 +425,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14661.53,
-     "upnl": -1110.07,
+     "usd": 14658.03,
+     "upnl": -1106.56,
      "leverage": null
     }
    ],
@@ -353,14 +437,28 @@
    "rank_group": "trading",
    "max_drawdown_pct": 73.7,
    "waiting_orders": 0,
-   "rank": 14
+   "rank": 16
   }
  ],
  "rotation": {
   "last_run": "2026-12-15T03:01:23Z",
   "ok": true,
-  "copies": 13,
+  "copies": 15,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DD",
+    "leader": "0x0ea82ecc7d0d498001a6fe03c9364750e538961a",
+    "kind": "GRADE F",
+    "why": "#15 FAST, HIGH RISK graded 15 Dec: 90d ?, 30d +340 pct, fall 53 pct; BACK FROM THE BENCH: traded again"
+   },
+   {
+    "action": "added",
+    "copy": "DE",
+    "leader": "0x6d34f2cecebd1afb2f036de57eec3f47feabe50f",
+    "kind": "GRADE F",
+    "why": "#26 FAST, HIGH RISK graded 15 Dec: 90d +66 pct, 30d +177 pct, fall 74 pct; BACK FROM THE BENCH: traded again"
+   },
    {
     "action": "removed",
     "copy": "DD",
@@ -382,5 +480,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-15T03:21:01Z"
+ "pushed_at": "2026-12-15T03:31:02Z"
 }
