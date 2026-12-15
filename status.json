@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-15 15:51:25 UTC",
- "generated_unix": 1797349885,
+ "generated": "2026-12-15 16:01:29 UTC",
+ "generated_unix": 1797350489,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,8 +20,8 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-15 15:51:21",
-   "last_update_unix": 1797349881,
+   "last_update": "2026-12-15 16:01:25",
+   "last_update_unix": 1797350485,
    "age_s": 4,
    "stale": false,
    "start_usd": 1000.0,
@@ -62,9 +62,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-15 15:51:19",
-   "last_update_unix": 1797349879,
-   "age_s": 6,
+   "last_update": "2026-12-15 16:01:25",
+   "last_update_unix": 1797350485,
+   "age_s": 4,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -343,14 +343,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-15 15:51:18",
-   "last_update_unix": 1797349878,
+   "last_update": "2026-12-15 16:01:08",
+   "last_update_unix": 1797350468,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 3441.26,
-   "profit_usd": -6558.74,
-   "profit_pct": -65.587,
+   "equity": 3561.69,
+   "profit_usd": -6438.31,
+   "profit_pct": -64.383,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -361,8 +361,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 15125.74,
-     "upnl": -1574.27,
+     "usd": 15005.3,
+     "upnl": -1453.84,
      "leverage": null
     }
    ],
@@ -435,5 +435,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-15T15:52:16Z"
+ "pushed_at": "2026-12-15T16:02:18Z"
 }
