@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-15 13:21:33 UTC",
- "generated_unix": 1797340893,
+ "generated": "2026-12-15 13:31:14 UTC",
+ "generated_unix": 1797341474,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,22 +20,22 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-15 13:21:19",
-   "last_update_unix": 1797340879,
-   "age_s": 14,
+   "last_update": "2026-12-15 13:30:59",
+   "last_update_unix": 1797341459,
+   "age_s": 15,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1054.32,
-   "profit_usd": 54.32,
-   "profit_pct": 5.432,
-   "fees_paid": 1.5665,
-   "realized": 15.9748,
-   "gross_usd": 1245.38,
-   "fills": 22,
+   "equity": 1053.64,
+   "profit_usd": 53.64,
+   "profit_pct": 5.364,
+   "fees_paid": 1.7089,
+   "realized": 23.2744,
+   "gross_usd": 1082.13,
+   "fills": 24,
    "fills_maker": 4,
-   "fills_taker": 18,
-   "maker_share_pct": 18.2,
-   "open_positions": 4,
+   "fills_taker": 20,
+   "maker_share_pct": 16.7,
+   "open_positions": 3,
    "positions": [
     {
      "coin": "HYPE",
@@ -53,85 +53,21 @@
     },
     {
      "coin": "ZEC",
-     "size": -0.22,
-     "usd": 138.34,
+     "size": -0.18,
+     "usd": 113.19,
      "upnl": null,
      "leverage": 10
-    },
-    {
-     "coin": "para:DRV",
-     "size": 477.0,
-     "usd": 138.1,
-     "upnl": null,
-     "leverage": 5
-    }
-   ],
-   "sync_status": "degraded: book unavailable, leader unavailable",
-   "bot_stopped": false,
-   "weight_per_min": null,
-   "ceiling_per_min": null,
-   "peak_equity": 1057.84,
-   "drawdown_now_pct": 0.33,
-   "max_drawdown_pct": 1.55,
-   "passed_25": null,
-   "rank": 1,
-   "rank_group": "trading"
-  },
-  {
-   "id": "DE",
-   "label": "DE  6d34 #26 FAST, HIGH RISK graded 15 Dec: 90d +66 pct, 30d +177 pct, fall 74 pct; BACK FROM THE BENCH: traded again",
-   "name": "6d34 #26 FAST, HIGH RISK graded 15 Dec: 90d +66 pct, 30d +177 pct, fall 74 pct; BACK FROM THE BENCH: traded again (practice, like live)",
-   "service": "practice-6d34-live",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "0x6d34f2cecebd1afb2f036de57eec3f47feabe50f",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": true,
-   "version": "5.11.20",
-   "last_update": "2026-12-15 13:21:23",
-   "last_update_unix": 1797340883,
-   "age_s": 10,
-   "stale": false,
-   "start_usd": 1000.0,
-   "equity": 992.41,
-   "profit_usd": -7.59,
-   "profit_pct": -0.759,
-   "fees_paid": 0.7294,
-   "realized": 0.0,
-   "gross_usd": 2431.47,
-   "fills": 2,
-   "fills_maker": 2,
-   "fills_taker": 0,
-   "maker_share_pct": 100.0,
-   "open_positions": 2,
-   "positions": [
-    {
-     "coin": "xyz:ANT",
-     "size": -10.71,
-     "usd": 1334.76,
-     "upnl": null,
-     "leverage": 5
-    },
-    {
-     "coin": "xyz:XYZ100",
-     "size": -0.0421,
-     "usd": 1096.71,
-     "upnl": null,
-     "leverage": 5
     }
    ],
    "sync_status": "degraded: leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
-   "peak_equity": 1016.55,
-   "drawdown_now_pct": 2.37,
-   "max_drawdown_pct": 4.15,
+   "peak_equity": 1057.84,
+   "drawdown_now_pct": 0.4,
+   "max_drawdown_pct": 1.55,
    "passed_25": null,
-   "rank": 2,
+   "rank": 1,
    "rank_group": "trading"
   },
   {
@@ -148,9 +84,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-15 13:21:28",
-   "last_update_unix": 1797340888,
-   "age_s": 5,
+   "last_update": "2026-12-15 13:31:05",
+   "last_update_unix": 1797341465,
+   "age_s": 9,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -165,7 +101,7 @@
    "maker_share_pct": null,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "degraded: book unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -173,7 +109,7 @@
    "drawdown_now_pct": 0.0,
    "max_drawdown_pct": 0.0,
    "passed_25": null,
-   "rank": 3,
+   "rank": 2,
    "rank_group": "not started"
   },
   {
@@ -193,7 +129,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -213,7 +149,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -233,7 +169,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -253,7 +189,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -273,7 +209,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -293,7 +229,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -313,7 +249,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -333,7 +269,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -353,7 +289,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -373,7 +309,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -393,7 +329,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -413,7 +349,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 15,
+   "rank": 14,
    "rank_group": "stopped/failed"
   },
   {
@@ -429,14 +365,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-15 13:21:08",
-   "last_update_unix": 1797340868,
+   "last_update": "2026-12-15 13:31:01",
+   "last_update_unix": 1797341461,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 3993.15,
-   "profit_usd": -6006.85,
-   "profit_pct": -60.068,
+   "equity": 3958.08,
+   "profit_usd": -6041.92,
+   "profit_pct": -60.419,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -447,8 +383,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 14573.84,
-     "upnl": -1022.38,
+     "usd": 14608.92,
+     "upnl": -1057.45,
      "leverage": null
     }
    ],
@@ -459,14 +395,20 @@
    "rank_group": "trading",
    "max_drawdown_pct": 73.7,
    "waiting_orders": 0,
-   "rank": 16
+   "rank": 15
   }
  ],
  "rotation": {
   "last_run": "2026-12-15T03:01:23Z",
   "ok": true,
-  "copies": 15,
+  "copies": 14,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DE",
+    "leader": "0x6d34f2cecebd1afb2f036de57eec3f47feabe50f",
+    "reason": "idle: the trader made no trade for 12+ hours"
+   },
    {
     "action": "removed",
     "copy": "DD",
@@ -515,5 +457,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-15T13:22:01Z"
+ "pushed_at": "2026-12-15T13:32:01Z"
 }
