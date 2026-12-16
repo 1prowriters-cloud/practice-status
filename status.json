@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-16 03:22:02 UTC",
- "generated_unix": 1797391322,
+ "generated": "2026-12-16 03:32:58 UTC",
+ "generated_unix": 1797391978,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,22 +20,22 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-16 03:21:55",
-   "last_update_unix": 1797391315,
-   "age_s": 7,
+   "last_update": "2026-12-16 03:32:49",
+   "last_update_unix": 1797391969,
+   "age_s": 9,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1066.2,
-   "profit_usd": 66.2,
-   "profit_pct": 6.62,
-   "fees_paid": 8.2985,
+   "equity": 1065.78,
+   "profit_usd": 65.78,
+   "profit_pct": 6.578,
+   "fees_paid": 8.5122,
    "realized": 79.8081,
-   "gross_usd": 6541.01,
-   "fills": 40,
+   "gross_usd": 7015.89,
+   "fills": 41,
    "fills_maker": 8,
-   "fills_taker": 32,
-   "maker_share_pct": 20.0,
-   "open_positions": 3,
+   "fills_taker": 33,
+   "maker_share_pct": 19.5,
+   "open_positions": 4,
    "positions": [
     {
      "coin": "BTC",
@@ -43,6 +43,13 @@
      "usd": 1118.31,
      "upnl": null,
      "leverage": 40
+    },
+    {
+     "coin": "LIT",
+     "size": 218.0,
+     "usd": 474.88,
+     "upnl": null,
+     "leverage": 5
     },
     {
      "coin": "PENDLE",
@@ -64,7 +71,7 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1116.87,
-   "drawdown_now_pct": 4.54,
+   "drawdown_now_pct": 4.57,
    "max_drawdown_pct": 4.89,
    "passed_25": null,
    "rank": 1,
@@ -84,14 +91,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-16 03:21:55",
-   "last_update_unix": 1797391315,
-   "age_s": 7,
+   "last_update": "2026-12-16 03:32:53",
+   "last_update_unix": 1797391973,
+   "age_s": 5,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1019.51,
-   "profit_usd": 19.51,
-   "profit_pct": 1.951,
+   "equity": 1021.0,
+   "profit_usd": 21.0,
+   "profit_pct": 2.1,
    "fees_paid": 0.5901,
    "realized": 0.0,
    "gross_usd": 3933.75,
@@ -114,7 +121,7 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1022.84,
-   "drawdown_now_pct": 0.33,
+   "drawdown_now_pct": 0.18,
    "max_drawdown_pct": 5.29,
    "passed_25": null,
    "rank": 2,
@@ -134,8 +141,8 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-16 03:21:58",
-   "last_update_unix": 1797391318,
+   "last_update": "2026-12-16 03:32:54",
+   "last_update_unix": 1797391974,
    "age_s": 4,
    "stale": false,
    "start_usd": 1000.0,
@@ -163,6 +170,48 @@
    "rank_group": "not started"
   },
   {
+   "id": "DJ",
+   "label": "DJ  f147 #17 FAST, HIGH RISK graded 16 Dec: 90d ?, 30d +212 pct, fall 94 pct; BACK FROM THE BENCH: traded again",
+   "name": "f147 #17 FAST, HIGH RISK graded 16 Dec: 90d ?, 30d +212 pct, fall 94 pct; BACK FROM THE BENCH: traded again (practice, like live)",
+   "service": "practice-f147-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xf147e4ec8e15e01166a92feff8a067be5c2ab6e7",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-16 03:32:52",
+   "last_update_unix": 1797391972,
+   "age_s": 6,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "ok",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 4,
+   "rank_group": "not started"
+  },
+  {
    "id": "DN",
    "label": "DN  4494 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 16 Dec: 90d +341 pct, 30d +91 pct, fall 19 pct; copied since 06 Dec; last copy trade 131 h ago; since copied: copy unknown vs trader +11 pct",
    "name": "4494 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 16 Dec: 90d +341 pct, 30d +91 pct, fall 19 pct; copied since 06 Dec; last copy trade 131 h ago; since copied: copy unknown vs trader +11 pct (practice, like live)",
@@ -179,7 +228,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -199,7 +248,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -219,7 +268,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -239,7 +288,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -259,7 +308,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -279,7 +328,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -299,7 +348,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -319,7 +368,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -339,7 +388,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -359,7 +408,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 14,
    "rank_group": "stopped/failed"
   },
   {
@@ -379,7 +428,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 15,
    "rank_group": "stopped/failed"
   },
   {
@@ -399,7 +448,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 15,
+   "rank": 16,
    "rank_group": "stopped/failed"
   },
   {
@@ -415,14 +464,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-16 03:21:30",
-   "last_update_unix": 1797391290,
+   "last_update": "2026-12-16 03:32:56",
+   "last_update_unix": 1797391976,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 3016.81,
-   "profit_usd": -6983.19,
-   "profit_pct": -69.832,
+   "equity": 2941.98,
+   "profit_usd": -7058.02,
+   "profit_pct": -70.58,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -433,8 +482,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 15550.18,
-     "upnl": -1998.72,
+     "usd": 15625.02,
+     "upnl": -2073.55,
      "leverage": null
     }
    ],
@@ -445,14 +494,21 @@
    "rank_group": "trading",
    "max_drawdown_pct": 75.8,
    "waiting_orders": 0,
-   "rank": 16
+   "rank": 17
   }
  ],
  "rotation": {
   "last_run": "2026-12-16T03:03:52Z",
   "ok": true,
-  "copies": 15,
+  "copies": 16,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DJ",
+    "leader": "0xf147e4ec8e15e01166a92feff8a067be5c2ab6e7",
+    "kind": "GRADE F",
+    "why": "#17 FAST, HIGH RISK graded 16 Dec: 90d ?, 30d +212 pct, fall 94 pct; BACK FROM THE BENCH: traded again"
+   },
    {
     "action": "removed",
     "copy": "DE",
@@ -469,5 +525,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-16T03:23:00Z"
+ "pushed_at": "2026-12-16T03:33:01Z"
 }
