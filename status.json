@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-17 08:04:35 UTC",
- "generated_unix": 1797494675,
+ "generated": "2026-12-17 08:14:40 UTC",
+ "generated_unix": 1797495280,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-17 08:04:33",
-   "last_update_unix": 1797494673,
-   "age_s": 2,
+   "last_update": "2026-12-17 08:14:40",
+   "last_update_unix": 1797495280,
+   "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1009.13,
-   "profit_usd": 9.13,
-   "profit_pct": 0.913,
+   "equity": 1010.02,
+   "profit_usd": 10.02,
+   "profit_pct": 1.002,
    "fees_paid": 0.1168,
    "realized": 0.0,
    "gross_usd": 259.64,
@@ -57,7 +57,7 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1010.71,
-   "drawdown_now_pct": 0.16,
+   "drawdown_now_pct": 0.07,
    "max_drawdown_pct": 0.28,
    "passed_25": null,
    "rank": 1,
@@ -302,51 +302,6 @@
    "note": "no numbers yet (starting up)",
    "rank": 13,
    "rank_group": "stopped/failed"
-  },
-  {
-   "id": "E3",
-   "copy": "E3",
-   "label": "Eagle replay \u00b7 Dec 1 exits checked retrospectively \u00b7 USDT \u00b7 3x per coin \u00b7 verify positions on Binance",
-   "name": "Eagle Binance practice 3",
-   "service": "eagle-practice",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "Eagle",
-   "copy_mode": "Telegram signals",
-   "role": "practice",
-   "has_status": true,
-   "last_update": "2026-12-17 07:56:15",
-   "last_update_unix": 1797494175,
-   "age_s": 0,
-   "stale": false,
-   "start_usd": 10000.0,
-   "equity": 2782.95,
-   "profit_usd": -7217.05,
-   "profit_pct": -72.17,
-   "fees_paid": 207.2288,
-   "fills": 213,
-   "fills_maker": null,
-   "fills_taker": null,
-   "maker_share_pct": null,
-   "open_positions": 1,
-   "positions": [
-    {
-     "coin": "Short ANT",
-     "size": -116.927455,
-     "usd": 15784.04,
-     "upnl": -2232.57,
-     "leverage": null
-    }
-   ],
-   "started": "2026-11-24",
-   "issues": [
-    "Historical correction. Forward result unverified."
-   ],
-   "rank_group": "trading",
-   "max_drawdown_pct": 76.9,
-   "waiting_orders": 0,
-   "rank": 14
   }
  ],
  "rotation": {
@@ -369,5 +324,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-17T08:04:42Z"
+ "pushed_at": "2026-12-17T08:14:43Z"
 }
