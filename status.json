@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-17 11:14:44 UTC",
- "generated_unix": 1797506084,
+ "generated": "2026-12-17 11:24:52 UTC",
+ "generated_unix": 1797506692,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,36 +20,29 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-17 11:14:39",
-   "last_update_unix": 1797506079,
-   "age_s": 5,
+   "last_update": "2026-12-17 11:24:46",
+   "last_update_unix": 1797506686,
+   "age_s": 6,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 989.79,
-   "profit_usd": -10.21,
-   "profit_pct": -1.021,
-   "fees_paid": 0.9577,
-   "realized": 0.0,
-   "gross_usd": 1960.18,
-   "fills": 5,
+   "equity": 988.78,
+   "profit_usd": -11.22,
+   "profit_pct": -1.122,
+   "fees_paid": 1.6113,
+   "realized": -7.3458,
+   "gross_usd": 1421.35,
+   "fills": 7,
    "fills_maker": 3,
-   "fills_taker": 2,
-   "maker_share_pct": 60.0,
-   "open_positions": 2,
+   "fills_taker": 4,
+   "maker_share_pct": 42.9,
+   "open_positions": 1,
    "positions": [
     {
      "coin": "xyz:GOOGL",
-     "size": -4.889,
-     "usd": 1331.36,
+     "size": -5.219,
+     "usd": 1421.35,
      "upnl": null,
      "leverage": 20
-    },
-    {
-     "coin": "xyz:NVDA",
-     "size": -4.88,
-     "usd": 628.83,
-     "upnl": null,
-     "leverage": 10
     }
    ],
    "sync_status": "ok",
@@ -57,8 +50,8 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 1.02,
-   "max_drawdown_pct": 1.09,
+   "drawdown_now_pct": 1.12,
+   "max_drawdown_pct": 1.19,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -337,5 +330,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-17T11:15:00Z"
+ "pushed_at": "2026-12-17T11:25:01Z"
 }
