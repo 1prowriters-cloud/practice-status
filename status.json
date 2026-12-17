@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-17 04:23:50 UTC",
- "generated_unix": 1797481430,
+ "generated": "2026-12-17 04:33:58 UTC",
+ "generated_unix": 1797482038,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-17 04:23:47",
-   "last_update_unix": 1797481427,
-   "age_s": 3,
+   "last_update": "2026-12-17 04:33:53",
+   "last_update_unix": 1797482033,
+   "age_s": 5,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1009.24,
-   "profit_usd": 9.24,
-   "profit_pct": 0.924,
+   "equity": 1009.56,
+   "profit_usd": 9.56,
+   "profit_pct": 0.956,
    "fees_paid": 0.1168,
    "realized": 0.0,
    "gross_usd": 259.64,
@@ -57,53 +57,11 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1010.05,
-   "drawdown_now_pct": 0.08,
+   "drawdown_now_pct": 0.05,
    "max_drawdown_pct": 0.28,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
-  },
-  {
-   "id": "DJ",
-   "label": "DJ  66c8 #1 money maker 17 Dec: 90d +1011 pct, 30d +59 pct, fall 18 pct; copied since 16 Dec; no copy trade yet; since copied: copy unknown vs trader +0 pct",
-   "name": "66c8 #1 money maker 17 Dec: 90d +1011 pct, 30d +59 pct, fall 18 pct; copied since 16 Dec; no copy trade yet; since copied: copy unknown vs trader +0 pct (practice, like live)",
-   "service": "practice-66c8-live",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "0x66c89a9e1996a01a6979203937e1fd79f20acd8a",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": true,
-   "version": "5.11.20",
-   "last_update": "2026-12-17 04:23:36",
-   "last_update_unix": 1797481416,
-   "age_s": 14,
-   "stale": false,
-   "start_usd": 1000.0,
-   "equity": 1000.0,
-   "profit_usd": 0.0,
-   "profit_pct": 0.0,
-   "fees_paid": 0.0,
-   "realized": 0.0,
-   "gross_usd": 0.0,
-   "fills": 0,
-   "fills_maker": 0,
-   "fills_taker": 0,
-   "maker_share_pct": null,
-   "open_positions": 0,
-   "positions": [],
-   "sync_status": "degraded: book unavailable, leader unavailable",
-   "bot_stopped": false,
-   "weight_per_min": null,
-   "ceiling_per_min": null,
-   "peak_equity": 1000.0,
-   "drawdown_now_pct": 0.0,
-   "max_drawdown_pct": 0.0,
-   "passed_25": null,
-   "rank": 2,
-   "rank_group": "not started"
   },
   {
    "id": "DP",
@@ -122,7 +80,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 2,
    "rank_group": "stopped/failed"
   },
   {
@@ -142,7 +100,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -162,7 +120,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -182,7 +140,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -202,7 +160,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -222,7 +180,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -242,7 +200,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -262,7 +220,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -282,7 +240,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -302,7 +260,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -322,7 +280,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -342,7 +300,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -358,14 +316,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-17 04:23:19",
-   "last_update_unix": 1797481399,
+   "last_update": "2026-12-17 04:33:44",
+   "last_update_unix": 1797482024,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 2892.87,
-   "profit_usd": -7107.13,
-   "profit_pct": -71.071,
+   "equity": 2889.36,
+   "profit_usd": -7110.64,
+   "profit_pct": -71.106,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -376,8 +334,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 15674.13,
-     "upnl": -2122.66,
+     "usd": 15677.63,
+     "upnl": -2126.17,
      "leverage": null
     }
    ],
@@ -388,14 +346,20 @@
    "rank_group": "trading",
    "max_drawdown_pct": 76.9,
    "waiting_orders": 0,
-   "rank": 15
+   "rank": 14
   }
  ],
  "rotation": {
   "last_run": "2026-12-17T03:05:14Z",
   "ok": true,
-  "copies": 14,
+  "copies": 13,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DJ",
+    "leader": "0x66c89a9e1996a01a6979203937e1fd79f20acd8a",
+    "reason": "idle: this copy made no trade for 12+ hours (the trader's trades are too small to copy, or he is waiting)"
+   },
    {
     "action": "removed",
     "copy": "DD",
@@ -405,5 +369,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-17T04:24:26Z"
+ "pushed_at": "2026-12-17T04:34:27Z"
 }
