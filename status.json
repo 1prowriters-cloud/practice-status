@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-17 07:04:07 UTC",
- "generated_unix": 1797491047,
+ "generated": "2026-12-17 07:14:12 UTC",
+ "generated_unix": 1797491652,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-17 07:04:03",
-   "last_update_unix": 1797491043,
+   "last_update": "2026-12-17 07:14:08",
+   "last_update_unix": 1797491648,
    "age_s": 4,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1009.55,
-   "profit_usd": 9.55,
-   "profit_pct": 0.955,
+   "equity": 1009.64,
+   "profit_usd": 9.64,
+   "profit_pct": 0.964,
    "fees_paid": 0.1168,
    "realized": 0.0,
    "gross_usd": 259.64,
@@ -52,7 +52,7 @@
      "leverage": 3
     }
    ],
-   "sync_status": "degraded: leader unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -316,14 +316,14 @@
    "copy_mode": "Telegram signals",
    "role": "practice",
    "has_status": true,
-   "last_update": "2026-12-17 07:03:57",
-   "last_update_unix": 1797491037,
+   "last_update": "2026-12-17 07:13:49",
+   "last_update_unix": 1797491629,
    "age_s": 0,
    "stale": false,
    "start_usd": 10000.0,
-   "equity": 2816.86,
-   "profit_usd": -7183.14,
-   "profit_pct": -71.831,
+   "equity": 2801.66,
+   "profit_usd": -7198.34,
+   "profit_pct": -71.983,
    "fees_paid": 207.2288,
    "fills": 213,
    "fills_maker": null,
@@ -334,8 +334,8 @@
     {
      "coin": "Short ANT",
      "size": -116.927455,
-     "usd": 15750.13,
-     "upnl": -2198.67,
+     "usd": 15765.33,
+     "upnl": -2213.87,
      "leverage": null
     }
    ],
@@ -369,5 +369,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-17T07:04:42Z"
+ "pushed_at": "2026-12-17T07:14:42Z"
 }
