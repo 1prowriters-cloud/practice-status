@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-17 09:54:03 UTC",
- "generated_unix": 1797501243,
+ "generated": "2026-12-17 10:04:07 UTC",
+ "generated_unix": 1797501847,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,23 +20,30 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-17 09:54:01",
-   "last_update_unix": 1797501241,
-   "age_s": 2,
+   "last_update": "2026-12-17 10:04:01",
+   "last_update_unix": 1797501841,
+   "age_s": 6,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 996.75,
-   "profit_usd": -3.25,
-   "profit_pct": -0.325,
-   "fees_paid": 0.1886,
+   "equity": 996.77,
+   "profit_usd": -3.23,
+   "profit_pct": -0.323,
+   "fees_paid": 0.3155,
    "realized": 0.0,
-   "gross_usd": 628.83,
-   "fills": 1,
-   "fills_maker": 1,
+   "gross_usd": 1051.67,
+   "fills": 2,
+   "fills_maker": 2,
    "fills_taker": 0,
    "maker_share_pct": 100.0,
-   "open_positions": 1,
+   "open_positions": 2,
    "positions": [
+    {
+     "coin": "xyz:GOOGL",
+     "size": -1.554,
+     "usd": 422.84,
+     "upnl": null,
+     "leverage": 20
+    },
     {
      "coin": "xyz:NVDA",
      "size": -4.88,
@@ -330,5 +337,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-17T09:54:56Z"
+ "pushed_at": "2026-12-17T10:04:57Z"
 }
