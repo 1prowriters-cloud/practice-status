@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-18 12:46:39 UTC",
- "generated_unix": 1797597999,
+ "generated": "2026-12-18 12:56:43 UTC",
+ "generated_unix": 1797598603,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,9 +20,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-18 12:46:34",
-   "last_update_unix": 1797597994,
-   "age_s": 5,
+   "last_update": "2026-12-18 12:56:41",
+   "last_update_unix": 1797598601,
+   "age_s": 2,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -303,5 +303,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-18T12:47:07Z"
+ "pushed_at": "2026-12-18T12:57:08Z"
 }
