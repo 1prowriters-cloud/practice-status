@@ -1,53 +1,11 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-18 08:16:42 UTC",
- "generated_unix": 1797581802,
+ "generated": "2026-12-18 08:26:03 UTC",
+ "generated_unix": 1797582363,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
  "copies": [
-  {
-   "id": "DC",
-   "label": "DC  d146 #7 FAST, HIGH RISK 18 Dec: 90d ?, 30d +91 pct, fall 13 pct; copied since 17 Dec; last copy trade 7 h ago; since copied: copy unknown vs trader -3 pct",
-   "name": "d146 #7 FAST, HIGH RISK 18 Dec: 90d ?, 30d +91 pct, fall 13 pct; copied since 17 Dec; last copy trade 7 h ago; since copied: copy unknown vs trader -3 pct (practice, like live)",
-   "service": "practice-d146-live",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "0xd14686b2ecbc0f1e47c6902ff0ad04bbd1011606",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": true,
-   "version": "5.11.20",
-   "last_update": "2026-12-18 08:16:29",
-   "last_update_unix": 1797581789,
-   "age_s": 13,
-   "stale": false,
-   "start_usd": 1000.0,
-   "equity": 979.56,
-   "profit_usd": -20.44,
-   "profit_pct": -2.044,
-   "fees_paid": 4.1408,
-   "realized": -16.3026,
-   "gross_usd": 0.0,
-   "fills": 14,
-   "fills_maker": 3,
-   "fills_taker": 11,
-   "maker_share_pct": 21.4,
-   "open_positions": 0,
-   "positions": [],
-   "sync_status": "ok",
-   "bot_stopped": false,
-   "weight_per_min": null,
-   "ceiling_per_min": null,
-   "peak_equity": 1000.23,
-   "drawdown_now_pct": 2.07,
-   "max_drawdown_pct": 2.07,
-   "passed_25": null,
-   "rank": 1,
-   "rank_group": "trading"
-  },
   {
    "id": "DD",
    "label": "DD  f147 #8 FAST, HIGH RISK 18 Dec: 90d ?, 30d +82 pct, fall 94 pct; copied since 18 Dec; no copy trade yet; since copied: copy unknown vs trader +0 pct",
@@ -62,9 +20,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-18 08:16:33",
-   "last_update_unix": 1797581793,
-   "age_s": 9,
+   "last_update": "2026-12-18 08:26:02",
+   "last_update_unix": 1797582362,
+   "age_s": 1,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -87,7 +45,7 @@
    "drawdown_now_pct": 0.0,
    "max_drawdown_pct": 0.0,
    "passed_25": null,
-   "rank": 2,
+   "rank": 1,
    "rank_group": "not started"
   },
   {
@@ -107,7 +65,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 2,
    "rank_group": "stopped/failed"
   },
   {
@@ -127,7 +85,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -147,7 +105,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -167,7 +125,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -187,7 +145,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -207,7 +165,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -227,7 +185,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -247,7 +205,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -267,7 +225,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -287,7 +245,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -307,7 +265,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -327,16 +285,23 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 13,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-18T03:04:08Z",
   "ok": true,
-  "copies": 14,
-  "changes": [],
+  "copies": 13,
+  "changes": [
+   {
+    "action": "removed",
+    "copy": "DC",
+    "leader": "0xd14686b2ecbc0f1e47c6902ff0ad04bbd1011606",
+    "reason": "idle: the trader made no trade for 12+ hours"
+   }
+  ],
   "error": null
  },
- "pushed_at": "2026-12-18T08:16:53Z"
+ "pushed_at": "2026-12-18T08:26:54Z"
 }
