@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-19 12:37:58 UTC",
- "generated_unix": 1797683878,
+ "generated": "2026-12-19 12:48:01 UTC",
+ "generated_unix": 1797684481,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,33 +20,41 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-19 12:37:58",
-   "last_update_unix": 1797683878,
-   "age_s": 0,
+   "last_update": "2026-12-19 12:47:58",
+   "last_update_unix": 1797684478,
+   "age_s": 3,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1000.0,
-   "profit_usd": 0.0,
-   "profit_pct": 0.0,
-   "fees_paid": 0.0,
+   "equity": 999.58,
+   "profit_usd": -0.42,
+   "profit_pct": -0.042,
+   "fees_paid": 0.2031,
    "realized": 0.0,
-   "gross_usd": 0.0,
-   "fills": 0,
+   "gross_usd": 451.38,
+   "fills": 1,
    "fills_maker": 0,
-   "fills_taker": 0,
-   "maker_share_pct": null,
-   "open_positions": 0,
-   "positions": [],
+   "fills_taker": 1,
+   "maker_share_pct": 0.0,
+   "open_positions": 1,
+   "positions": [
+    {
+     "coin": "TAO",
+     "size": -2.496,
+     "usd": 451.38,
+     "upnl": null,
+     "leverage": 5
+    }
+   ],
    "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 0.0,
-   "max_drawdown_pct": 0.0,
+   "drawdown_now_pct": 0.04,
+   "max_drawdown_pct": 0.04,
    "passed_25": null,
    "rank": 1,
-   "rank_group": "not started"
+   "rank_group": "trading"
   },
   {
    "id": "DP",
@@ -329,5 +337,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-19T12:38:23Z"
+ "pushed_at": "2026-12-19T12:48:23Z"
 }
