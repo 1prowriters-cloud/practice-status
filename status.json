@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-20 21:30:10 UTC",
- "generated_unix": 1797802210,
+ "generated": "2026-12-20 21:40:13 UTC",
+ "generated_unix": 1797802813,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -254,5 +254,5 @@
   "changes": [],
   "error": null
  },
- "pushed_at": "2026-12-20T21:30:25Z"
+ "pushed_at": "2026-12-20T21:40:25Z"
 }
