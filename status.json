@@ -1,11 +1,53 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-21 00:20:04 UTC",
- "generated_unix": 1797812404,
+ "generated": "2026-12-21 00:29:54 UTC",
+ "generated_unix": 1797812994,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
  "copies": [
+  {
+   "id": "DC",
+   "label": "DC  fe4f #2 money maker graded 21 Dec: 90d +395 pct, 30d +45 pct, fall 30 pct; added in the hourly check",
+   "name": "fe4f #2 money maker graded 21 Dec: 90d +395 pct, 30d +45 pct, fall 30 pct; added in the hourly check (practice, like live)",
+   "service": "practice-fe4f-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-21 00:29:52",
+   "last_update_unix": 1797812992,
+   "age_s": 2,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "ok",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 1,
+   "rank_group": "not started"
+  },
   {
    "id": "DP",
    "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #4 FAST, HIGH RISK 20 Dec: 90d +2415 pct, 30d +146 pct, fall 43 pct; copied since 30 Nov; last copy trade 218 h ago; since copied: copy unknown vs trader +9 pct",
@@ -23,7 +65,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 1,
+   "rank": 2,
    "rank_group": "stopped/failed"
   },
   {
@@ -43,7 +85,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 2,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -63,7 +105,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -83,7 +125,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -103,7 +145,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -123,7 +165,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -143,7 +185,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -163,7 +205,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -183,7 +225,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -203,7 +245,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -223,7 +265,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -243,16 +285,24 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 13,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-20T03:01:09Z",
   "ok": true,
-  "copies": 12,
-  "changes": [],
+  "copies": 13,
+  "changes": [
+   {
+    "action": "added",
+    "copy": "DC",
+    "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
+    "kind": "GRADE A",
+    "why": "#2 money maker graded 21 Dec: 90d +395 pct, 30d +45 pct, fall 30 pct; added in the hourly check"
+   }
+  ],
   "error": null
  },
- "pushed_at": "2026-12-21T00:20:38Z"
+ "pushed_at": "2026-12-21T00:30:38Z"
 }
