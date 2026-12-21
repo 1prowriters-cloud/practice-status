@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-21 01:40:14 UTC",
- "generated_unix": 1797817214,
+ "generated": "2026-12-21 01:50:17 UTC",
+ "generated_unix": 1797817817,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,34 +20,34 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-21 01:40:11",
-   "last_update_unix": 1797817211,
-   "age_s": 3,
+   "last_update": "2026-12-21 01:50:17",
+   "last_update_unix": 1797817817,
+   "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 999.01,
-   "profit_usd": -0.99,
-   "profit_pct": -0.099,
-   "fees_paid": 2.402,
+   "equity": 983.95,
+   "profit_usd": -16.05,
+   "profit_pct": -1.605,
+   "fees_paid": 3.3187,
    "realized": 4.0625,
-   "gross_usd": 1866.85,
-   "fills": 7,
-   "fills_maker": 1,
-   "fills_taker": 6,
-   "maker_share_pct": 14.3,
+   "gross_usd": 3076.16,
+   "fills": 14,
+   "fills_maker": 4,
+   "fills_taker": 10,
+   "maker_share_pct": 28.6,
    "open_positions": 2,
    "positions": [
     {
      "coin": "xyz:KIOXIA",
-     "size": 15.308,
-     "usd": 890.25,
+     "size": 26.352,
+     "usd": 1529.26,
      "upnl": null,
      "leverage": 5
     },
     {
      "coin": "xyz:SNDK",
-     "size": -10.809,
-     "usd": 976.6,
+     "size": -17.104,
+     "usd": 1546.9,
      "upnl": null,
      "leverage": 5
     }
@@ -57,8 +57,8 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1003.87,
-   "drawdown_now_pct": 0.48,
-   "max_drawdown_pct": 0.48,
+   "drawdown_now_pct": 1.98,
+   "max_drawdown_pct": 2.31,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -319,5 +319,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-21T01:40:41Z"
+ "pushed_at": "2026-12-21T01:50:42Z"
 }
