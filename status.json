@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-21 01:30:13 UTC",
- "generated_unix": 1797816613,
+ "generated": "2026-12-21 01:40:14 UTC",
+ "generated_unix": 1797817214,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,30 +20,45 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-21 01:30:08",
-   "last_update_unix": 1797816608,
-   "age_s": 5,
+   "last_update": "2026-12-21 01:40:11",
+   "last_update_unix": 1797817211,
+   "age_s": 3,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1003.26,
-   "profit_usd": 3.26,
-   "profit_pct": 0.326,
-   "fees_paid": 0.8048,
+   "equity": 999.01,
+   "profit_usd": -0.99,
+   "profit_pct": -0.099,
+   "fees_paid": 2.402,
    "realized": 4.0625,
-   "gross_usd": 0.0,
-   "fills": 4,
-   "fills_maker": 0,
-   "fills_taker": 4,
-   "maker_share_pct": 0.0,
-   "open_positions": 0,
-   "positions": [],
+   "gross_usd": 1866.85,
+   "fills": 7,
+   "fills_maker": 1,
+   "fills_taker": 6,
+   "maker_share_pct": 14.3,
+   "open_positions": 2,
+   "positions": [
+    {
+     "coin": "xyz:KIOXIA",
+     "size": 15.308,
+     "usd": 890.25,
+     "upnl": null,
+     "leverage": 5
+    },
+    {
+     "coin": "xyz:SNDK",
+     "size": -10.809,
+     "usd": 976.6,
+     "upnl": null,
+     "leverage": 5
+    }
+   ],
    "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1003.87,
-   "drawdown_now_pct": 0.06,
-   "max_drawdown_pct": 0.06,
+   "drawdown_now_pct": 0.48,
+   "max_drawdown_pct": 0.48,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -304,5 +319,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-21T01:30:39Z"
+ "pushed_at": "2026-12-21T01:40:41Z"
 }
