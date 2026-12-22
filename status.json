@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-22 07:40:54 UTC",
- "generated_unix": 1797925254,
+ "generated": "2026-12-22 07:50:54 UTC",
+ "generated_unix": 1797925854,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,9 +20,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-22 07:40:54",
-   "last_update_unix": 1797925254,
-   "age_s": 0,
+   "last_update": "2026-12-22 07:50:51",
+   "last_update_unix": 1797925851,
+   "age_s": 3,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1001.08,
@@ -37,7 +37,7 @@
    "maker_share_pct": 22.2,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "degraded: leader unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -62,27 +62,34 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-22 07:40:53",
-   "last_update_unix": 1797925253,
+   "last_update": "2026-12-22 07:50:53",
+   "last_update_unix": 1797925853,
    "age_s": 1,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 948.46,
-   "profit_usd": -51.54,
-   "profit_pct": -5.154,
-   "fees_paid": 2.0637,
+   "equity": 946.88,
+   "profit_usd": -53.12,
+   "profit_pct": -5.312,
+   "fees_paid": 2.0851,
    "realized": -45.8768,
-   "gross_usd": 1873.58,
-   "fills": 42,
-   "fills_maker": 14,
+   "gross_usd": 2016.1,
+   "fills": 44,
+   "fills_maker": 16,
    "fills_taker": 28,
-   "maker_share_pct": 33.3,
-   "open_positions": 9,
+   "maker_share_pct": 36.4,
+   "open_positions": 11,
    "positions": [
     {
      "coin": "AAVE",
      "size": 0.47,
      "usd": 43.16,
+     "upnl": null,
+     "leverage": 3
+    },
+    {
+     "coin": "ADA",
+     "size": 927.0,
+     "usd": 114.02,
      "upnl": null,
      "leverage": 3
     },
@@ -106,6 +113,13 @@
      "usd": 380.98,
      "upnl": null,
      "leverage": 10
+    },
+    {
+     "coin": "FARTCOIN",
+     "size": 460.9,
+     "usd": 28.5,
+     "upnl": null,
+     "leverage": 5
     },
     {
      "coin": "NEAR",
@@ -143,13 +157,13 @@
      "leverage": 7
     }
    ],
-   "sync_status": "degraded: book unavailable, leader unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1001.95,
-   "drawdown_now_pct": 5.34,
-   "max_drawdown_pct": 5.37,
+   "drawdown_now_pct": 5.5,
+   "max_drawdown_pct": 5.64,
    "passed_25": null,
    "rank": 2,
    "rank_group": "trading"
@@ -421,5 +435,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-22T07:41:39Z"
+ "pushed_at": "2026-12-22T07:51:38Z"
 }
