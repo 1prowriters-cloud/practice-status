@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-22 07:30:55 UTC",
- "generated_unix": 1797924655,
+ "generated": "2026-12-22 07:40:54 UTC",
+ "generated_unix": 1797925254,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,9 +20,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-22 07:30:53",
-   "last_update_unix": 1797924653,
-   "age_s": 2,
+   "last_update": "2026-12-22 07:40:54",
+   "last_update_unix": 1797925254,
+   "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1001.08,
@@ -37,7 +37,7 @@
    "maker_share_pct": 22.2,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "ok",
+   "sync_status": "degraded: leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -62,27 +62,34 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-22 07:30:51",
-   "last_update_unix": 1797924651,
-   "age_s": 4,
+   "last_update": "2026-12-22 07:40:53",
+   "last_update_unix": 1797925253,
+   "age_s": 1,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 950.3,
-   "profit_usd": -49.7,
-   "profit_pct": -4.97,
-   "fees_paid": 1.4929,
+   "equity": 948.46,
+   "profit_usd": -51.54,
+   "profit_pct": -5.154,
+   "fees_paid": 2.0637,
    "realized": -45.8768,
-   "gross_usd": 554.33,
-   "fills": 35,
-   "fills_maker": 13,
-   "fills_taker": 22,
-   "maker_share_pct": 37.1,
-   "open_positions": 3,
+   "gross_usd": 1873.58,
+   "fills": 42,
+   "fills_maker": 14,
+   "fills_taker": 28,
+   "maker_share_pct": 33.3,
+   "open_positions": 9,
    "positions": [
     {
      "coin": "AAVE",
      "size": 0.47,
      "usd": 43.16,
+     "upnl": null,
+     "leverage": 3
+    },
+    {
+     "coin": "AVAX",
+     "size": 20.23,
+     "usd": 114.26,
      "upnl": null,
      "leverage": 3
     },
@@ -94,19 +101,54 @@
      "leverage": 13
     },
     {
-     "coin": "XRP",
-     "size": 130.0,
-     "usd": 97.05,
+     "coin": "ETH",
+     "size": 0.262,
+     "usd": 380.98,
+     "upnl": null,
+     "leverage": 10
+    },
+    {
+     "coin": "NEAR",
+     "size": 54.7,
+     "usd": 114.38,
      "upnl": null,
      "leverage": 6
+    },
+    {
+     "coin": "ONDO",
+     "size": 497.0,
+     "usd": 76.02,
+     "upnl": null,
+     "leverage": 3
+    },
+    {
+     "coin": "SOL",
+     "size": 5.34,
+     "usd": 304.31,
+     "upnl": null,
+     "leverage": 7
+    },
+    {
+     "coin": "XRP",
+     "size": 194.0,
+     "usd": 144.47,
+     "upnl": null,
+     "leverage": 6
+    },
+    {
+     "coin": "ZEC",
+     "size": 0.47,
+     "usd": 281.88,
+     "upnl": null,
+     "leverage": 7
     }
    ],
-   "sync_status": "ok",
+   "sync_status": "degraded: book unavailable, leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1001.95,
-   "drawdown_now_pct": 5.15,
+   "drawdown_now_pct": 5.34,
    "max_drawdown_pct": 5.37,
    "passed_25": null,
    "rank": 2,
@@ -379,5 +421,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-22T07:31:39Z"
+ "pushed_at": "2026-12-22T07:41:39Z"
 }
