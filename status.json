@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-23 21:21:54 UTC",
- "generated_unix": 1798060914,
+ "generated": "2026-12-23 21:31:54 UTC",
+ "generated_unix": 1798061514,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -245,33 +245,19 @@
    "note": "no numbers yet (starting up)",
    "rank": 12,
    "rank_group": "stopped/failed"
-  },
-  {
-   "id": "DJ",
-   "label": "DJ  b49b #23 FAST, HIGH RISK graded 23 Dec: 90d ?, 30d +185 pct, fall 49 pct; added in the hourly check",
-   "name": "b49b #23 FAST, HIGH RISK graded 23 Dec: 90d ?, 30d +185 pct, fall 49 pct; added in the hourly check (practice, like live)",
-   "service": "practice-b49b-live",
-   "service_state": "inactive",
-   "service_up": false,
-   "service_enabled": false,
-   "leader": "0xb49b7711955d872115e96b8413490f6757867a9f",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": false,
-   "last_update": null,
-   "age_s": null,
-   "stale": true,
-   "note": "no numbers yet (starting up)",
-   "rank": 13,
-   "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-23T03:05:46Z",
   "ok": true,
-  "copies": 13,
+  "copies": 12,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DJ",
+    "leader": "0xb49b7711955d872115e96b8413490f6757867a9f",
+    "reason": "idle: this copy made no trade for 12+ hours (the trader's trades are too small to copy, or he is waiting)"
+   },
    {
     "action": "removed",
     "copy": "DE",
@@ -344,5 +330,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-23T21:22:52Z"
+ "pushed_at": "2026-12-23T21:32:52Z"
 }
