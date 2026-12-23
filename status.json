@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-23 03:21:54 UTC",
- "generated_unix": 1797996114,
+ "generated": "2026-12-23 03:31:54 UTC",
+ "generated_unix": 1797996714,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,9 +20,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-23 03:21:39",
-   "last_update_unix": 1797996099,
-   "age_s": 15,
+   "last_update": "2026-12-23 03:31:42",
+   "last_update_unix": 1797996702,
+   "age_s": 12,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1066.19,
@@ -37,7 +37,7 @@
    "maker_share_pct": 30.6,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "degraded: leader unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -62,14 +62,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-23 03:21:46",
-   "last_update_unix": 1797996106,
-   "age_s": 8,
+   "last_update": "2026-12-23 03:31:50",
+   "last_update_unix": 1797996710,
+   "age_s": 4,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1012.06,
-   "profit_usd": 12.06,
-   "profit_pct": 1.206,
+   "equity": 1013.57,
+   "profit_usd": 13.57,
+   "profit_pct": 1.357,
    "fees_paid": 0.5475,
    "realized": 0.0,
    "gross_usd": 1216.63,
@@ -87,12 +87,12 @@
      "leverage": 40
     }
    ],
-   "sync_status": "degraded: book unavailable, leader unavailable",
+   "sync_status": "degraded: book unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1021.85,
-   "drawdown_now_pct": 0.96,
+   "drawdown_now_pct": 0.81,
    "max_drawdown_pct": 1.82,
    "passed_25": null,
    "rank": 2,
@@ -112,14 +112,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-23 03:21:39",
-   "last_update_unix": 1797996099,
-   "age_s": 15,
+   "last_update": "2026-12-23 03:31:50",
+   "last_update_unix": 1797996710,
+   "age_s": 4,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 974.95,
-   "profit_usd": -25.05,
-   "profit_pct": -2.505,
+   "equity": 970.55,
+   "profit_usd": -29.45,
+   "profit_pct": -2.945,
    "fees_paid": 9.6096,
    "realized": 10.0647,
    "gross_usd": 3255.87,
@@ -144,12 +144,12 @@
      "leverage": 5
     }
    ],
-   "sync_status": "degraded: leader unavailable",
+   "sync_status": "degraded: book unavailable, leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1003.87,
-   "drawdown_now_pct": 2.88,
+   "drawdown_now_pct": 3.32,
    "max_drawdown_pct": 7.56,
    "passed_25": null,
    "rank": 3,
@@ -169,9 +169,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-23 03:21:42",
-   "last_update_unix": 1797996102,
-   "age_s": 12,
+   "last_update": "2026-12-23 03:31:53",
+   "last_update_unix": 1797996713,
+   "age_s": 1,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -186,7 +186,7 @@
    "maker_share_pct": null,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "ok",
+   "sync_status": "degraded: book unavailable, leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -195,6 +195,48 @@
    "max_drawdown_pct": 0.0,
    "passed_25": null,
    "rank": 4,
+   "rank_group": "not started"
+  },
+  {
+   "id": "DR",
+   "label": "DR  c960 #19 FAST, HIGH RISK graded 23 Dec: 90d +1030 pct, 30d +253 pct, fall 51 pct; BACK FROM THE BENCH: traded again",
+   "name": "c960 #19 FAST, HIGH RISK graded 23 Dec: 90d +1030 pct, 30d +253 pct, fall 51 pct; BACK FROM THE BENCH: traded again (practice, like live)",
+   "service": "practice-c960-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-23 03:31:55",
+   "last_update_unix": 1797996715,
+   "age_s": 0,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "degraded: book unavailable, leader unavailable",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 5,
    "rank_group": "not started"
   },
   {
@@ -214,7 +256,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -234,7 +276,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -254,7 +296,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -274,7 +316,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -294,7 +336,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -314,7 +356,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -334,7 +376,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -354,7 +396,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -374,7 +416,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 14,
    "rank_group": "stopped/failed"
   },
   {
@@ -394,7 +436,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 15,
    "rank_group": "stopped/failed"
   },
   {
@@ -414,7 +456,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 15,
+   "rank": 16,
    "rank_group": "stopped/failed"
   },
   {
@@ -434,15 +476,22 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 16,
+   "rank": 17,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-23T03:05:46Z",
   "ok": true,
-  "copies": 16,
+  "copies": 17,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DR",
+    "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
+    "kind": "GRADE F",
+    "why": "#19 FAST, HIGH RISK graded 23 Dec: 90d +1030 pct, 30d +253 pct, fall 51 pct; BACK FROM THE BENCH: traded again"
+   },
    {
     "action": "removed",
     "copy": "DR",
@@ -458,5 +507,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-23T03:22:24Z"
+ "pushed_at": "2026-12-23T03:32:20Z"
 }
