@@ -1,31 +1,11 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-23 20:21:54 UTC",
- "generated_unix": 1798057314,
+ "generated": "2026-12-23 20:31:54 UTC",
+ "generated_unix": 1798057914,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
  "copies": [
-  {
-   "id": "DE",
-   "label": "DE  19b1 #7 money maker 23 Dec: 90d +65 pct, 30d +60 pct, fall 14 pct; copied since 21 Dec; last copy trade 6 h ago; since copied: copy unknown vs trader +4 pct",
-   "name": "19b1 #7 money maker 23 Dec: 90d +65 pct, 30d +60 pct, fall 14 pct; copied since 21 Dec; last copy trade 6 h ago; since copied: copy unknown vs trader +4 pct (practice, like live)",
-   "service": "practice-19b1-live",
-   "service_state": "inactive",
-   "service_up": false,
-   "service_enabled": false,
-   "leader": "0x19b1e36f874f7c5a3c99cbcc4ac865d4249bf73f",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": false,
-   "last_update": null,
-   "age_s": null,
-   "stale": true,
-   "note": "no numbers yet (starting up)",
-   "rank": 1,
-   "rank_group": "stopped/failed"
-  },
   {
    "id": "DP",
    "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #9 near miss 23 Dec: 90d +1044 pct, 30d +45 pct, fall 43 pct; misses: fell 43% from a high in the last 90 days (limit 40%); copied since 30 Nov; last copy trade 290 h ago; since copied: copy unknown vs trader +4 pct",
@@ -43,7 +23,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 2,
+   "rank": 1,
    "rank_group": "stopped/failed"
   },
   {
@@ -63,7 +43,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 2,
    "rank_group": "stopped/failed"
   },
   {
@@ -83,7 +63,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -103,7 +83,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -123,7 +103,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -143,7 +123,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -163,7 +143,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -183,7 +163,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -203,7 +183,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -223,7 +203,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -243,7 +223,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -263,7 +243,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -283,15 +263,21 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 13,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-23T03:05:46Z",
   "ok": true,
-  "copies": 14,
+  "copies": 13,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DE",
+    "leader": "0x19b1e36f874f7c5a3c99cbcc4ac865d4249bf73f",
+    "reason": "idle: the trader made no trade for 12+ hours"
+   },
    {
     "action": "removed",
     "copy": "DR",
@@ -358,5 +344,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-23T20:22:53Z"
+ "pushed_at": "2026-12-23T20:32:51Z"
 }
