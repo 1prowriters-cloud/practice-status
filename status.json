@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-24 05:22:54 UTC",
- "generated_unix": 1798089774,
+ "generated": "2026-12-24 05:32:54 UTC",
+ "generated_unix": 1798090374,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-24 05:22:43",
-   "last_update_unix": 1798089763,
-   "age_s": 11,
+   "last_update": "2026-12-24 05:32:41",
+   "last_update_unix": 1798090361,
+   "age_s": 13,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1011.99,
-   "profit_usd": 11.99,
-   "profit_pct": 1.199,
+   "equity": 1011.94,
+   "profit_usd": 11.94,
+   "profit_pct": 1.194,
    "fees_paid": 0.667,
    "realized": 0.0,
    "gross_usd": 2223.25,
@@ -49,8 +49,8 @@
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
-   "peak_equity": 1013.87,
-   "drawdown_now_pct": 0.18,
+   "peak_equity": 1020.82,
+   "drawdown_now_pct": 0.87,
    "max_drawdown_pct": 1.33,
    "passed_25": null,
    "rank": 1,
@@ -70,9 +70,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-24 05:22:49",
-   "last_update_unix": 1798089769,
-   "age_s": 5,
+   "last_update": "2026-12-24 05:32:35",
+   "last_update_unix": 1798090355,
+   "age_s": 19,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -87,7 +87,7 @@
    "maker_share_pct": null,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "ok",
+   "sync_status": "degraded: book unavailable, leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -96,6 +96,48 @@
    "max_drawdown_pct": 0.0,
    "passed_25": null,
    "rank": 2,
+   "rank_group": "not started"
+  },
+  {
+   "id": "DE",
+   "label": "DE  f83a #7 money maker graded 24 Dec: 90d +109 pct, 30d +51 pct, fall 7 pct; added in the hourly check",
+   "name": "f83a #7 money maker graded 24 Dec: 90d +109 pct, 30d +51 pct, fall 7 pct; added in the hourly check (practice, like live)",
+   "service": "practice-f83a-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-24 05:32:50",
+   "last_update_unix": 1798090370,
+   "age_s": 4,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "degraded: book unavailable, leader unavailable",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 3,
    "rank_group": "not started"
   },
   {
@@ -115,7 +157,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -135,7 +177,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -155,7 +197,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -175,7 +217,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -195,7 +237,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -215,7 +257,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -235,7 +277,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -255,7 +297,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -275,7 +317,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -295,7 +337,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -315,7 +357,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 14,
    "rank_group": "stopped/failed"
   },
   {
@@ -335,15 +377,22 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 15,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-24T03:02:01Z",
   "ok": true,
-  "copies": 14,
+  "copies": 15,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DE",
+    "leader": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0",
+    "kind": "GRADE A",
+    "why": "#7 money maker graded 24 Dec: 90d +109 pct, 30d +51 pct, fall 7 pct; added in the hourly check"
+   },
    {
     "action": "added",
     "copy": "DC",
@@ -373,5 +422,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-24T05:23:08Z"
+ "pushed_at": "2026-12-24T05:33:08Z"
 }
