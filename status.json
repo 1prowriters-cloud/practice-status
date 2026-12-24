@@ -1,11 +1,103 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-24 03:22:55 UTC",
- "generated_unix": 1798082575,
+ "generated": "2026-12-24 03:32:56 UTC",
+ "generated_unix": 1798083176,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
  "copies": [
+  {
+   "id": "DD",
+   "label": "DD  c960 #16 FAST, HIGH RISK graded 24 Dec: 90d +1124 pct, 30d +262 pct, fall 51 pct; BACK FROM THE BENCH: traded again",
+   "name": "c960 #16 FAST, HIGH RISK graded 24 Dec: 90d +1124 pct, 30d +262 pct, fall 51 pct; BACK FROM THE BENCH: traded again (practice, like live)",
+   "service": "practice-c960-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-24 03:33:01",
+   "last_update_unix": 1798083181,
+   "age_s": -4,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 994.09,
+   "profit_usd": -5.91,
+   "profit_pct": -0.591,
+   "fees_paid": 0.667,
+   "realized": 0.0,
+   "gross_usd": 2223.25,
+   "fills": 1,
+   "fills_maker": 1,
+   "fills_taker": 0,
+   "maker_share_pct": 100.0,
+   "open_positions": 1,
+   "positions": [
+    {
+     "coin": "xyz:SKHX",
+     "size": 2.515,
+     "usd": 2223.25,
+     "upnl": null,
+     "leverage": 10
+    }
+   ],
+   "sync_status": "ok",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1001.24,
+   "drawdown_now_pct": 0.71,
+   "max_drawdown_pct": 0.71,
+   "passed_25": null,
+   "rank": 1,
+   "rank_group": "trading"
+  },
+  {
+   "id": "DC",
+   "label": "DC  fe4f #3 money maker graded 24 Dec: 90d +438 pct, 30d +63 pct, fall 29 pct; BACK FROM THE BENCH: traded again",
+   "name": "fe4f #3 money maker graded 24 Dec: 90d +438 pct, 30d +63 pct, fall 29 pct; BACK FROM THE BENCH: traded again (practice, like live)",
+   "service": "practice-fe4f-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-24 03:33:00",
+   "last_update_unix": 1798083180,
+   "age_s": -3,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "ok",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 2,
+   "rank_group": "not started"
+  },
   {
    "id": "DP",
    "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #4 near miss 24 Dec: 90d +1055 pct, 30d +18 pct, fall 43 pct; misses: 30 days +18% (needs 20%+); copied since 30 Nov; last copy trade 314 h ago; since copied: copy unknown vs trader +3 pct",
@@ -23,7 +115,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 1,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -43,7 +135,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 2,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -63,7 +155,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -83,7 +175,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -103,7 +195,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -123,7 +215,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -143,7 +235,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -163,7 +255,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -183,7 +275,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -203,7 +295,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -223,7 +315,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -243,15 +335,29 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 14,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-24T03:02:01Z",
   "ok": true,
-  "copies": 12,
+  "copies": 14,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DC",
+    "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
+    "kind": "GRADE A",
+    "why": "#3 money maker graded 24 Dec: 90d +438 pct, 30d +63 pct, fall 29 pct; BACK FROM THE BENCH: traded again"
+   },
+   {
+    "action": "added",
+    "copy": "DD",
+    "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
+    "kind": "GRADE F",
+    "why": "#16 FAST, HIGH RISK graded 24 Dec: 90d +1124 pct, 30d +262 pct, fall 51 pct; BACK FROM THE BENCH: traded again"
+   },
    {
     "action": "removed",
     "copy": "DC",
@@ -267,5 +373,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-24T03:23:04Z"
+ "pushed_at": "2026-12-24T03:33:06Z"
 }
