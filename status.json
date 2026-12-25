@@ -1,15 +1,15 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-25 02:52:55 UTC",
- "generated_unix": 1798167175,
+ "generated": "2026-12-25 03:03:54 UTC",
+ "generated_unix": 1798167834,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
  "copies": [
   {
    "id": "DE",
-   "label": "DE  f83a #7 money maker graded 24 Dec: 90d +109 pct, 30d +51 pct, fall 7 pct; added in the hourly check",
-   "name": "f83a #7 money maker graded 24 Dec: 90d +109 pct, 30d +51 pct, fall 7 pct; added in the hourly check (practice, like live)",
+   "label": "DE  f83a #2 money maker 25 Dec: 90d +132 pct, 30d +67 pct, fall 7 pct; copied since 24 Dec; last copy trade 12 h ago; since copied: copy unknown vs trader +11 pct",
+   "name": "f83a #2 money maker 25 Dec: 90d +132 pct, 30d +67 pct, fall 7 pct; copied since 24 Dec; last copy trade 12 h ago; since copied: copy unknown vs trader +11 pct (practice, like live)",
    "service": "practice-f83a-live",
    "service_state": "active",
    "service_up": true,
@@ -20,9 +20,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-25 02:52:55",
-   "last_update_unix": 1798167175,
-   "age_s": 0,
+   "last_update": "2026-12-25 03:03:51",
+   "last_update_unix": 1798167831,
+   "age_s": 3,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1006.06,
@@ -37,7 +37,7 @@
    "maker_share_pct": 0.0,
    "open_positions": 0,
    "positions": [],
-   "sync_status": "degraded: leader unavailable",
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -49,123 +49,9 @@
    "rank_group": "trading"
   },
   {
-   "id": "DC",
-   "label": "DC  fe4f #3 money maker graded 24 Dec: 90d +438 pct, 30d +63 pct, fall 29 pct; BACK FROM THE BENCH: traded again",
-   "name": "fe4f #3 money maker graded 24 Dec: 90d +438 pct, 30d +63 pct, fall 29 pct; BACK FROM THE BENCH: traded again (practice, like live)",
-   "service": "practice-fe4f-live",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": true,
-   "version": "5.11.20",
-   "last_update": "2026-12-25 02:52:48",
-   "last_update_unix": 1798167168,
-   "age_s": 7,
-   "stale": false,
-   "start_usd": 1000.0,
-   "equity": 981.22,
-   "profit_usd": -18.78,
-   "profit_pct": -1.878,
-   "fees_paid": 2.1539,
-   "realized": 0.0,
-   "gross_usd": 3324.95,
-   "fills": 11,
-   "fills_maker": 5,
-   "fills_taker": 6,
-   "maker_share_pct": 45.5,
-   "open_positions": 2,
-   "positions": [
-    {
-     "coin": "xyz:KIOXIA",
-     "size": 28.576,
-     "usd": 1588.96,
-     "upnl": null,
-     "leverage": 5
-    },
-    {
-     "coin": "xyz:SNDK",
-     "size": -19.575,
-     "usd": 1736.0,
-     "upnl": null,
-     "leverage": 5
-    }
-   ],
-   "sync_status": "ok",
-   "bot_stopped": false,
-   "weight_per_min": null,
-   "ceiling_per_min": null,
-   "peak_equity": 1000.16,
-   "drawdown_now_pct": 1.89,
-   "max_drawdown_pct": 4.05,
-   "passed_25": null,
-   "rank": 2,
-   "rank_group": "trading"
-  },
-  {
-   "id": "DD",
-   "label": "DD  9960 #22 FAST, HIGH RISK graded 24 Dec: 90d ?, 30d +179 pct, fall 98 pct; added in the hourly check",
-   "name": "9960 #22 FAST, HIGH RISK graded 24 Dec: 90d ?, 30d +179 pct, fall 98 pct; added in the hourly check (practice, like live)",
-   "service": "practice-9960-live",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "0x9960fda17fb04fa3b9531cc608565a23882ab121",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": true,
-   "version": "5.11.20",
-   "last_update": "2026-12-25 02:52:50",
-   "last_update_unix": 1798167170,
-   "age_s": 5,
-   "stale": false,
-   "start_usd": 1000.0,
-   "equity": 951.0,
-   "profit_usd": -49.0,
-   "profit_pct": -4.9,
-   "fees_paid": 1.2947,
-   "realized": 17.3672,
-   "gross_usd": 4116.15,
-   "fills": 5,
-   "fills_maker": 2,
-   "fills_taker": 3,
-   "maker_share_pct": 40.0,
-   "open_positions": 2,
-   "positions": [
-    {
-     "coin": "BTC",
-     "size": -0.08369,
-     "usd": 4065.61,
-     "upnl": null,
-     "leverage": 15
-    },
-    {
-     "coin": "TAO",
-     "size": 0.302,
-     "usd": 50.54,
-     "upnl": null,
-     "leverage": 5
-    }
-   ],
-   "sync_status": "ok",
-   "bot_stopped": false,
-   "weight_per_min": null,
-   "ceiling_per_min": null,
-   "peak_equity": 1028.37,
-   "drawdown_now_pct": 7.52,
-   "max_drawdown_pct": 9.4,
-   "passed_25": null,
-   "rank": 3,
-   "rank_group": "trading"
-  },
-  {
    "id": "DP",
-   "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #4 near miss 24 Dec: 90d +1055 pct, 30d +18 pct, fall 43 pct; misses: 30 days +18% (needs 20%+); copied since 30 Nov; last copy trade 314 h ago; since copied: copy unknown vs trader +3 pct",
-   "name": "fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #4 near miss 24 Dec: 90d +1055 pct, 30d +18 pct, fall 43 pct; misses: 30 days +18% (needs 20%+); copied since 30 Nov; last copy trade 314 h ago; since copied: copy unknown vs trader +3 pct (practice, like live)",
+   "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #5 near miss 25 Dec: 90d +1073 pct, 30d +22 pct, fall 43 pct; misses: fell 43% from a high in the last 90 days (limit 40%); copied since 30 Nov; last copy trade 338 h ago; since copied: copy unknown vs trader +6 pct",
+   "name": "fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #5 near miss 25 Dec: 90d +1073 pct, 30d +22 pct, fall 43 pct; misses: fell 43% from a high in the last 90 days (limit 40%); copied since 30 Nov; last copy trade 338 h ago; since copied: copy unknown vs trader +6 pct (practice, like live)",
    "service": "practice-fcac-live",
    "service_state": "inactive",
    "service_up": false,
@@ -179,13 +65,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 2,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DN",
-   "label": "DN  4494 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +380 pct, 30d +50 pct, fall 20 pct; copied since 06 Dec; last copy trade 323 h ago; since copied: copy unknown vs trader +2 pct",
-   "name": "4494 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +380 pct, 30d +50 pct, fall 20 pct; copied since 06 Dec; last copy trade 323 h ago; since copied: copy unknown vs trader +2 pct (practice, like live)",
+   "label": "DN  4494 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +389 pct, 30d +47 pct, fall 20 pct; copied since 06 Dec; last copy trade 347 h ago; since copied: copy unknown vs trader +4 pct",
+   "name": "4494 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +389 pct, 30d +47 pct, fall 20 pct; copied since 06 Dec; last copy trade 347 h ago; since copied: copy unknown vs trader +4 pct (practice, like live)",
    "service": "practice-4494-live",
    "service_state": "inactive",
    "service_up": false,
@@ -199,13 +85,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DO",
-   "label": "DO  84b4 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- FAST, HIGH RISK 24 Dec: 90d ?, 30d +372 pct, fall 31 pct; copied since 30 Nov; last copy trade 342 h ago; since copied: copy unknown vs trader +206 pct",
-   "name": "84b4 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- FAST, HIGH RISK 24 Dec: 90d ?, 30d +372 pct, fall 31 pct; copied since 30 Nov; last copy trade 342 h ago; since copied: copy unknown vs trader +206 pct (practice, like live)",
+   "label": "DO  84b4 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- FAST, HIGH RISK 25 Dec: 90d ?, 30d +227 pct, fall 31 pct; copied since 30 Nov; last copy trade 366 h ago; since copied: copy unknown vs trader +206 pct",
+   "name": "84b4 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- FAST, HIGH RISK 25 Dec: 90d ?, 30d +227 pct, fall 31 pct; copied since 30 Nov; last copy trade 366 h ago; since copied: copy unknown vs trader +206 pct (practice, like live)",
    "service": "practice-84b4-live",
    "service_state": "inactive",
    "service_up": false,
@@ -219,13 +105,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DF",
-   "label": "DF  e31d owner pick, size 2 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d ?, 30d +21 pct, fall 26 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -6 pct",
-   "name": "e31d owner pick, size 2 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d ?, 30d +21 pct, fall 26 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -6 pct (practice, like live)",
+   "label": "DF  e31d owner pick, size 2 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d +3 pct, fall 25 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -15 pct",
+   "name": "e31d owner pick, size 2 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d +3 pct, fall 25 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -15 pct (practice, like live)",
    "service": "practice-e31d-live",
    "service_state": "inactive",
    "service_up": false,
@@ -239,13 +125,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DB",
-   "label": "DB  ee16 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +107 pct, 30d +34 pct, fall 16 pct; copied since 06 Dec; last copy trade 327 h ago; since copied: copy unknown vs trader -2 pct",
-   "name": "ee16 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +107 pct, 30d +34 pct, fall 16 pct; copied since 06 Dec; last copy trade 327 h ago; since copied: copy unknown vs trader -2 pct (practice, like live)",
+   "label": "DB  ee16 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +85 pct, 30d +21 pct, fall 23 pct; copied since 06 Dec; last copy trade 351 h ago; since copied: copy unknown vs trader -12 pct",
+   "name": "ee16 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +85 pct, 30d +21 pct, fall 23 pct; copied since 06 Dec; last copy trade 351 h ago; since copied: copy unknown vs trader -12 pct (practice, like live)",
    "service": "practice-ee16-live",
    "service_state": "inactive",
    "service_up": false,
@@ -259,13 +145,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DM",
-   "label": "DM  7c71 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d ?, 30d +44 pct, fall 36 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -29 pct",
-   "name": "7c71 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d ?, 30d +44 pct, fall 36 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -29 pct (practice, like live)",
+   "label": "DM  7c71 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d +35 pct, fall 36 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -31 pct",
+   "name": "7c71 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d +35 pct, fall 36 pct; copied since 06 Dec; no copy trade yet; since copied: copy unknown vs trader -31 pct (practice, like live)",
    "service": "practice-7c71-live",
    "service_state": "inactive",
    "service_up": false,
@@ -279,13 +165,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DI",
-   "label": "DI  3304 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +105 pct, 30d +14 pct, fall 37 pct; copied since 06 Dec; last copy trade 343 h ago; since copied: copy unknown vs trader -14 pct",
-   "name": "3304 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +105 pct, 30d +14 pct, fall 37 pct; copied since 06 Dec; last copy trade 343 h ago; since copied: copy unknown vs trader -14 pct (practice, like live)",
+   "label": "DI  3304 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +108 pct, 30d +16 pct, fall 37 pct; copied since 06 Dec; last copy trade 367 h ago; since copied: copy unknown vs trader -13 pct",
+   "name": "3304 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +108 pct, 30d +16 pct, fall 37 pct; copied since 06 Dec; last copy trade 367 h ago; since copied: copy unknown vs trader -13 pct (practice, like live)",
    "service": "practice-3304-live",
    "service_state": "inactive",
    "service_up": false,
@@ -299,13 +185,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DQ",
-   "label": "DQ  1ae5 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +76 pct, 30d +48 pct, fall 37 pct; copied since 06 Dec; last copy trade 277 h ago; since copied: copy unknown vs trader +22 pct",
-   "name": "1ae5 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +76 pct, 30d +48 pct, fall 37 pct; copied since 06 Dec; last copy trade 277 h ago; since copied: copy unknown vs trader +22 pct (practice, like live)",
+   "label": "DQ  1ae5 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +76 pct, 30d +48 pct, fall 37 pct; copied since 06 Dec; last copy trade 301 h ago; since copied: copy unknown vs trader +22 pct",
+   "name": "1ae5 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +76 pct, 30d +48 pct, fall 37 pct; copied since 06 Dec; last copy trade 301 h ago; since copied: copy unknown vs trader +22 pct (practice, like live)",
    "service": "practice-1ae5-live",
    "service_state": "inactive",
    "service_up": false,
@@ -319,13 +205,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DA",
-   "label": "DA  a4c3 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +105 pct, 30d +30 pct, fall 7 pct; copied since 06 Dec; last copy trade 338 h ago; since copied: copy unknown vs trader +3 pct",
-   "name": "a4c3 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +105 pct, 30d +30 pct, fall 7 pct; copied since 06 Dec; last copy trade 338 h ago; since copied: copy unknown vs trader +3 pct (practice, like live)",
+   "label": "DA  a4c3 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +106 pct, 30d +32 pct, fall 7 pct; copied since 06 Dec; last copy trade 362 h ago; since copied: copy unknown vs trader +4 pct",
+   "name": "a4c3 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +106 pct, 30d +32 pct, fall 7 pct; copied since 06 Dec; last copy trade 362 h ago; since copied: copy unknown vs trader +4 pct (practice, like live)",
    "service": "practice-a4c3-live",
    "service_state": "inactive",
    "service_up": false,
@@ -339,13 +225,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DG",
-   "label": "DG  cbb9 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d ?, 30d +27 pct, fall 13 pct; copied since 06 Dec; last copy trade 356 h ago; since copied: copy unknown vs trader -6 pct",
-   "name": "cbb9 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d ?, 30d +27 pct, fall 13 pct; copied since 06 Dec; last copy trade 356 h ago; since copied: copy unknown vs trader -6 pct (practice, like live)",
+   "label": "DG  cbb9 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d +17 pct, fall 13 pct; copied since 06 Dec; last copy trade 380 h ago; since copied: copy unknown vs trader -6 pct",
+   "name": "cbb9 owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d +17 pct, fall 13 pct; copied since 06 Dec; last copy trade 380 h ago; since copied: copy unknown vs trader -6 pct (practice, like live)",
    "service": "practice-cbb9-live",
    "service_state": "inactive",
    "service_up": false,
@@ -359,13 +245,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DK",
-   "label": "DK  b500 owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d -17 pct, 30d -99 pct, fall 100 pct; copied since 06 Dec; last copy trade 356 h ago; since copied: copy unknown vs trader -191 pct",
-   "name": "b500 owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d -17 pct, 30d -99 pct, fall 100 pct; copied since 06 Dec; last copy trade 356 h ago; since copied: copy unknown vs trader -191 pct (practice, like live)",
+   "label": "DK  b500 owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d ?, fall 100 pct; copied since 06 Dec; last copy trade 380 h ago; since copied: copy unknown vs trader -203 pct",
+   "name": "b500 owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d ?, 30d ?, fall 100 pct; copied since 06 Dec; last copy trade 380 h ago; since copied: copy unknown vs trader -203 pct (practice, like live)",
    "service": "practice-b500-live",
    "service_state": "inactive",
    "service_up": false,
@@ -379,13 +265,13 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
    "id": "DH",
-   "label": "DH  888e owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +153 pct, 30d +38 pct, fall 31 pct; copied since 06 Dec; last copy trade 307 h ago; since copied: copy unknown vs trader +16 pct",
-   "name": "888e owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 24 Dec: 90d +153 pct, 30d +38 pct, fall 31 pct; copied since 06 Dec; last copy trade 307 h ago; since copied: copy unknown vs trader +16 pct (practice, like live)",
+   "label": "DH  888e owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +163 pct, 30d +43 pct, fall 21 pct; copied since 06 Dec; last copy trade 331 h ago; since copied: copy unknown vs trader +22 pct",
+   "name": "888e owner pick, size 4 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 25 Dec: 90d +163 pct, 30d +43 pct, fall 21 pct; copied since 06 Dec; last copy trade 331 h ago; since copied: copy unknown vs trader +22 pct (practice, like live)",
    "service": "practice-888e-live",
    "service_state": "inactive",
    "service_up": false,
@@ -399,102 +285,29 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 15,
+   "rank": 13,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
-  "last_run": "2026-12-24T03:02:01Z",
+  "last_run": "2026-12-25T03:01:13Z",
   "ok": true,
-  "copies": 15,
+  "copies": 13,
   "changes": [
    {
     "action": "removed",
-    "copy": "DS",
-    "leader": "0x29e1b9269d5f36d6e3e32ddb678bc99bb64ae415",
-    "reason": "idle: this copy made no trade for 12+ hours (the trader's trades are too small to copy, or he is waiting)"
-   },
-   {
-    "action": "removed",
-    "copy": "DJ",
-    "leader": "0xce7c851f49d96ab3a7465b844c0e6818531ae3e4",
+    "copy": "DC",
+    "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
     "reason": "idle: the trader made no trade for 12+ hours"
    },
    {
-    "action": "added",
+    "action": "removed",
     "copy": "DD",
     "leader": "0x9960fda17fb04fa3b9531cc608565a23882ab121",
-    "kind": "GRADE F",
-    "why": "#22 FAST, HIGH RISK graded 24 Dec: 90d ?, 30d +179 pct, fall 98 pct; added in the hourly check"
-   },
-   {
-    "action": "removed",
-    "copy": "DR",
-    "leader": "0xdc32e17e4115b1ad108fbec2608c4f6e8ddbccd5",
-    "reason": "idle: the trader made no trade for 12+ hours"
-   },
-   {
-    "action": "removed",
-    "copy": "DD",
-    "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
-    "reason": "idle: the trader made no trade for 12+ hours"
-   },
-   {
-    "action": "added",
-    "copy": "DS",
-    "leader": "0x29e1b9269d5f36d6e3e32ddb678bc99bb64ae415",
-    "kind": "GRADE A",
-    "why": "#6 money maker graded 24 Dec: 90d +129 pct, 30d +35 pct, fall 6 pct; added in the hourly check"
-   },
-   {
-    "action": "added",
-    "copy": "DR",
-    "leader": "0xdc32e17e4115b1ad108fbec2608c4f6e8ddbccd5",
-    "kind": "GRADE F",
-    "why": "#25 FAST, HIGH RISK graded 24 Dec: 90d ?, 30d +164 pct, fall 43 pct; added in the hourly check"
-   },
-   {
-    "action": "added",
-    "copy": "DJ",
-    "leader": "0xce7c851f49d96ab3a7465b844c0e6818531ae3e4",
-    "kind": "GRADE A",
-    "why": "#4 money maker graded 24 Dec: 90d +260 pct, 30d +52 pct, fall 11 pct; BACK FROM THE BENCH: traded again"
-   },
-   {
-    "action": "added",
-    "copy": "DE",
-    "leader": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0",
-    "kind": "GRADE A",
-    "why": "#7 money maker graded 24 Dec: 90d +109 pct, 30d +51 pct, fall 7 pct; added in the hourly check"
-   },
-   {
-    "action": "added",
-    "copy": "DC",
-    "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
-    "kind": "GRADE A",
-    "why": "#3 money maker graded 24 Dec: 90d +438 pct, 30d +63 pct, fall 29 pct; BACK FROM THE BENCH: traded again"
-   },
-   {
-    "action": "added",
-    "copy": "DD",
-    "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
-    "kind": "GRADE F",
-    "why": "#16 FAST, HIGH RISK graded 24 Dec: 90d +1124 pct, 30d +262 pct, fall 51 pct; BACK FROM THE BENCH: traded again"
-   },
-   {
-    "action": "removed",
-    "copy": "DC",
-    "leader": "0xfe4fdca48f113a9846896f3608251244fb13e79e",
-    "reason": "idle: the trader made no trade for 12+ hours"
-   },
-   {
-    "action": "removed",
-    "copy": "DD",
-    "leader": "0xc96082ce9b414e2f9058613980b7ffb83e05d3a5",
-    "reason": "idle: the trader made no trade for 12+ hours"
+    "reason": "bad: D  not a money maker: his % return over 30 or 90 days is not reliable; fell 96% from a high in the last 90 days (limit 40%); fell 100% from a high within the last 180 days (limit 50%): he has blown up recently (his % return over 30 or 90 days is not reliable; fell 96% from a high in the last 90 days (limit 40%))"
    }
   ],
   "error": null
  },
- "pushed_at": "2026-12-25T02:54:03Z"
+ "pushed_at": "2026-12-25T03:04:02Z"
 }
