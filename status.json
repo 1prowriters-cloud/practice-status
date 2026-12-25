@@ -1,11 +1,61 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-25 09:23:54 UTC",
- "generated_unix": 1798190634,
+ "generated": "2026-12-25 09:33:54 UTC",
+ "generated_unix": 1798191234,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
  "copies": [
+  {
+   "id": "DC",
+   "label": "DC  33fb #8 FAST, HIGH RISK graded 25 Dec: 90d +1969 pct, 30d +594 pct, fall 43 pct; added in the hourly check",
+   "name": "33fb #8 FAST, HIGH RISK graded 25 Dec: 90d +1969 pct, 30d +594 pct, fall 43 pct; added in the hourly check (practice, like live)",
+   "service": "practice-33fb-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0x33fb9032a46393efbc22b4b43dd736f9bc20774a",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-25 09:33:51",
+   "last_update_unix": 1798191231,
+   "age_s": 3,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 983.59,
+   "profit_usd": -16.41,
+   "profit_pct": -1.641,
+   "fees_paid": 9.843,
+   "realized": 0.0,
+   "gross_usd": 10936.72,
+   "fills": 1,
+   "fills_maker": 0,
+   "fills_taker": 1,
+   "maker_share_pct": 0.0,
+   "open_positions": 1,
+   "positions": [
+    {
+     "coin": "xyz:SP500",
+     "size": -1.476,
+     "usd": 10936.72,
+     "upnl": null,
+     "leverage": 50
+    }
+   ],
+   "sync_status": "ok",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 1.64,
+   "max_drawdown_pct": 1.64,
+   "passed_25": null,
+   "rank": 1,
+   "rank_group": "trading"
+  },
   {
    "id": "DP",
    "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #5 near miss 25 Dec: 90d +1073 pct, 30d +22 pct, fall 43 pct; misses: fell 43% from a high in the last 90 days (limit 40%); copied since 30 Nov; last copy trade 338 h ago; since copied: copy unknown vs trader +6 pct",
@@ -23,7 +73,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 1,
+   "rank": 2,
    "rank_group": "stopped/failed"
   },
   {
@@ -43,7 +93,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 2,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -63,7 +113,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -83,7 +133,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -103,7 +153,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -123,7 +173,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -143,7 +193,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -163,7 +213,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -183,7 +233,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -203,7 +253,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -223,7 +273,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -243,15 +293,22 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 13,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-25T03:01:13Z",
   "ok": true,
-  "copies": 12,
+  "copies": 13,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DC",
+    "leader": "0x33fb9032a46393efbc22b4b43dd736f9bc20774a",
+    "kind": "GRADE F",
+    "why": "#8 FAST, HIGH RISK graded 25 Dec: 90d +1969 pct, 30d +594 pct, fall 43 pct; added in the hourly check"
+   },
    {
     "action": "removed",
     "copy": "DE",
@@ -273,5 +330,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-25T09:24:17Z"
+ "pushed_at": "2026-12-25T09:34:17Z"
 }
