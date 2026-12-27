@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-27 17:45:54 UTC",
- "generated_unix": 1798393554,
+ "generated": "2026-12-27 17:55:56 UTC",
+ "generated_unix": 1798394156,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,30 +20,23 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-27 17:45:55",
-   "last_update_unix": 1798393555,
+   "last_update": "2026-12-27 17:55:57",
+   "last_update_unix": 1798394157,
    "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 981.07,
-   "profit_usd": -18.93,
-   "profit_pct": -1.893,
-   "fees_paid": 2.6392,
-   "realized": 0.0,
-   "gross_usd": 3648.26,
-   "fills": 2,
+   "equity": 976.86,
+   "profit_usd": -23.14,
+   "profit_pct": -2.314,
+   "fees_paid": 3.2896,
+   "realized": -13.7533,
+   "gross_usd": 2216.65,
+   "fills": 3,
    "fills_maker": 0,
-   "fills_taker": 2,
+   "fills_taker": 3,
    "maker_share_pct": 0.0,
-   "open_positions": 2,
+   "open_positions": 1,
    "positions": [
-    {
-     "coin": "ZEC",
-     "size": -1.77,
-     "usd": 1431.61,
-     "upnl": null,
-     "leverage": 10
-    },
     {
      "coin": "xyz:DRAM",
      "size": 55.1,
@@ -57,8 +50,8 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1001.23,
-   "drawdown_now_pct": 2.01,
-   "max_drawdown_pct": 2.01,
+   "drawdown_now_pct": 2.43,
+   "max_drawdown_pct": 2.54,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -319,5 +312,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-27T17:46:45Z"
+ "pushed_at": "2026-12-27T17:56:45Z"
 }
