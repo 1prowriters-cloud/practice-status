@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-28 11:16:57 UTC",
- "generated_unix": 1798456617,
+ "generated": "2026-12-28 11:26:55 UTC",
+ "generated_unix": 1798457215,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 11:16:56",
-   "last_update_unix": 1798456616,
-   "age_s": 1,
+   "last_update": "2026-12-28 11:26:49",
+   "last_update_unix": 1798457209,
+   "age_s": 6,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 999.59,
-   "profit_usd": -0.41,
-   "profit_pct": -0.041,
+   "equity": 999.63,
+   "profit_usd": -0.37,
+   "profit_pct": -0.037,
    "fees_paid": 0.0923,
    "realized": 0.0,
    "gross_usd": 615.62,
@@ -70,14 +70,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 11:16:55",
-   "last_update_unix": 1798456615,
-   "age_s": 2,
+   "last_update": "2026-12-28 11:26:50",
+   "last_update_unix": 1798457210,
+   "age_s": 5,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 955.57,
-   "profit_usd": -44.43,
-   "profit_pct": -4.443,
+   "equity": 957.53,
+   "profit_usd": -42.47,
+   "profit_pct": -4.247,
    "fees_paid": 2.4241,
    "realized": -8.3355,
    "gross_usd": 2802.69,
@@ -100,53 +100,11 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 4.44,
+   "drawdown_now_pct": 4.25,
    "max_drawdown_pct": 6.14,
    "passed_25": null,
    "rank": 2,
    "rank_group": "trading"
-  },
-  {
-   "id": "DD",
-   "label": "DD  52af #20 FAST, HIGH RISK graded 28 Dec: 90d +846 pct, 30d +141 pct, fall 15 pct; added in the hourly check",
-   "name": "52af #20 FAST, HIGH RISK graded 28 Dec: 90d +846 pct, 30d +141 pct, fall 15 pct; added in the hourly check (practice, like live)",
-   "service": "practice-52af-live",
-   "service_state": "active",
-   "service_up": true,
-   "service_enabled": true,
-   "leader": "0x52aff2aafa35e9a7bb17755d2099d76753519eec",
-   "copy_mode": "fills",
-   "role": "watch",
-   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
-   "has_status": true,
-   "version": "5.11.20",
-   "last_update": "2026-12-28 11:17:04",
-   "last_update_unix": 1798456624,
-   "age_s": -6,
-   "stale": false,
-   "start_usd": 1000.0,
-   "equity": 1000.0,
-   "profit_usd": 0.0,
-   "profit_pct": 0.0,
-   "fees_paid": 0.0,
-   "realized": 0.0,
-   "gross_usd": 0.0,
-   "fills": 0,
-   "fills_maker": 0,
-   "fills_taker": 0,
-   "maker_share_pct": null,
-   "open_positions": 0,
-   "positions": [],
-   "sync_status": "degraded: leader unavailable",
-   "bot_stopped": false,
-   "weight_per_min": null,
-   "ceiling_per_min": null,
-   "peak_equity": 1000.0,
-   "drawdown_now_pct": 0.0,
-   "max_drawdown_pct": 0.0,
-   "passed_25": null,
-   "rank": 3,
-   "rank_group": "not started"
   },
   {
    "id": "DP",
@@ -165,7 +123,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 3,
    "rank_group": "stopped/failed"
   },
   {
@@ -185,7 +143,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -205,7 +163,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -225,7 +183,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -245,7 +203,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -265,7 +223,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -285,7 +243,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -305,7 +263,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -325,7 +283,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -345,7 +303,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -365,7 +323,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -380,6 +338,26 @@
    "copy_mode": "fills",
    "role": "watch",
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": false,
+   "last_update": null,
+   "age_s": null,
+   "stale": true,
+   "note": "no numbers yet (starting up)",
+   "rank": 14,
+   "rank_group": "stopped/failed"
+  },
+  {
+   "id": "DD",
+   "label": "DD  52af #20 FAST, HIGH RISK graded 28 Dec: 90d +846 pct, 30d +141 pct, fall 15 pct; added in the hourly check",
+   "name": null,
+   "service": "practice-52af-live",
+   "service_state": "inactive",
+   "service_up": false,
+   "service_enabled": false,
+   "leader": null,
+   "copy_mode": null,
+   "role": null,
+   "code_sha256": null,
    "has_status": false,
    "last_update": null,
    "age_s": null,
@@ -430,5 +408,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-28T11:17:15Z"
+ "pushed_at": "2026-12-28T11:27:15Z"
 }
