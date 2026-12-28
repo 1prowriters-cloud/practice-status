@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-28 05:25:54 UTC",
- "generated_unix": 1798435554,
+ "generated": "2026-12-28 05:36:55 UTC",
+ "generated_unix": 1798436215,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,27 +20,27 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 05:25:52",
-   "last_update_unix": 1798435552,
-   "age_s": 2,
+   "last_update": "2026-12-28 05:36:52",
+   "last_update_unix": 1798436212,
+   "age_s": 3,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 989.53,
-   "profit_usd": -10.47,
-   "profit_pct": -1.047,
-   "fees_paid": 1.3573,
-   "realized": -3.849,
-   "gross_usd": 1731.51,
-   "fills": 4,
+   "equity": 981.26,
+   "profit_usd": -18.74,
+   "profit_pct": -1.874,
+   "fees_paid": 1.9008,
+   "realized": -8.3355,
+   "gross_usd": 1123.14,
+   "fills": 7,
    "fills_maker": 1,
-   "fills_taker": 3,
-   "maker_share_pct": 25.0,
+   "fills_taker": 6,
+   "maker_share_pct": 14.3,
    "open_positions": 1,
    "positions": [
     {
      "coin": "xyz:SKHX",
-     "size": 2.035,
-     "usd": 1731.51,
+     "size": 1.32,
+     "usd": 1123.14,
      "upnl": null,
      "leverage": 10
     }
@@ -50,8 +50,8 @@
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 1.05,
-   "max_drawdown_pct": 1.4,
+   "drawdown_now_pct": 1.87,
+   "max_drawdown_pct": 1.87,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -324,5 +324,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-28T05:26:59Z"
+ "pushed_at": "2026-12-28T05:36:59Z"
 }
