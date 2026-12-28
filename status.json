@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-28 11:26:55 UTC",
- "generated_unix": 1798457215,
+ "generated": "2026-12-28 11:36:55 UTC",
+ "generated_unix": 1798457815,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 11:26:49",
-   "last_update_unix": 1798457209,
-   "age_s": 6,
+   "last_update": "2026-12-28 11:36:55",
+   "last_update_unix": 1798457815,
+   "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 999.63,
-   "profit_usd": -0.37,
-   "profit_pct": -0.037,
+   "equity": 999.71,
+   "profit_usd": -0.29,
+   "profit_pct": -0.029,
    "fees_paid": 0.0923,
    "realized": 0.0,
    "gross_usd": 615.62,
@@ -45,13 +45,13 @@
      "leverage": 10
     }
    ],
-   "sync_status": "ok",
+   "sync_status": "degraded: leader unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 0.04,
-   "max_drawdown_pct": 0.04,
+   "drawdown_now_pct": 0.03,
+   "max_drawdown_pct": 0.05,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -70,14 +70,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 11:26:50",
-   "last_update_unix": 1798457210,
-   "age_s": 5,
+   "last_update": "2026-12-28 11:36:58",
+   "last_update_unix": 1798457818,
+   "age_s": -2,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 957.53,
-   "profit_usd": -42.47,
-   "profit_pct": -4.247,
+   "equity": 957.5,
+   "profit_usd": -42.5,
+   "profit_pct": -4.25,
    "fees_paid": 2.4241,
    "realized": -8.3355,
    "gross_usd": 2802.69,
@@ -95,7 +95,7 @@
      "leverage": 10
     }
    ],
-   "sync_status": "ok",
+   "sync_status": "degraded: book unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
@@ -345,33 +345,19 @@
    "note": "no numbers yet (starting up)",
    "rank": 14,
    "rank_group": "stopped/failed"
-  },
-  {
-   "id": "DD",
-   "label": "DD  52af #20 FAST, HIGH RISK graded 28 Dec: 90d +846 pct, 30d +141 pct, fall 15 pct; added in the hourly check",
-   "name": null,
-   "service": "practice-52af-live",
-   "service_state": "inactive",
-   "service_up": false,
-   "service_enabled": false,
-   "leader": null,
-   "copy_mode": null,
-   "role": null,
-   "code_sha256": null,
-   "has_status": false,
-   "last_update": null,
-   "age_s": null,
-   "stale": true,
-   "note": "no numbers yet (starting up)",
-   "rank": 15,
-   "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-28T03:01:18Z",
   "ok": true,
-  "copies": 15,
+  "copies": 14,
   "changes": [
+   {
+    "action": "removed",
+    "copy": "DD",
+    "leader": "0x52aff2aafa35e9a7bb17755d2099d76753519eec",
+    "reason": "idle: the trader made no trade for 12+ hours"
+   },
    {
     "action": "added",
     "copy": "DE",
@@ -408,5 +394,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-28T11:27:15Z"
+ "pushed_at": "2026-12-28T11:37:14Z"
 }
