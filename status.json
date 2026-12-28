@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-28 05:06:55 UTC",
- "generated_unix": 1798434415,
+ "generated": "2026-12-28 05:16:55 UTC",
+ "generated_unix": 1798435015,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,33 +20,41 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 05:06:55",
-   "last_update_unix": 1798434415,
+   "last_update": "2026-12-28 05:16:56",
+   "last_update_unix": 1798435016,
    "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 1000.0,
-   "profit_usd": 0.0,
-   "profit_pct": 0.0,
-   "fees_paid": 0.0,
+   "equity": 987.75,
+   "profit_usd": -12.25,
+   "profit_pct": -1.225,
+   "fees_paid": 0.7298,
    "realized": 0.0,
-   "gross_usd": 0.0,
-   "fills": 0,
-   "fills_maker": 0,
+   "gross_usd": 2432.62,
+   "fills": 1,
+   "fills_maker": 1,
    "fills_taker": 0,
-   "maker_share_pct": null,
-   "open_positions": 0,
-   "positions": [],
-   "sync_status": "degraded: leader unavailable",
+   "maker_share_pct": 100.0,
+   "open_positions": 1,
+   "positions": [
+    {
+     "coin": "xyz:SKHX",
+     "size": 2.859,
+     "usd": 2432.62,
+     "upnl": null,
+     "leverage": 10
+    }
+   ],
+   "sync_status": "ok",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 0.0,
-   "max_drawdown_pct": 0.0,
+   "drawdown_now_pct": 1.23,
+   "max_drawdown_pct": 1.23,
    "passed_25": null,
    "rank": 1,
-   "rank_group": "not started"
+   "rank_group": "trading"
   },
   {
    "id": "DP",
@@ -316,5 +324,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-28T05:06:59Z"
+ "pushed_at": "2026-12-28T05:16:58Z"
 }
