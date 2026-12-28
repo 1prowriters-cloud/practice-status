@@ -1,7 +1,7 @@
 {
  "server": "bholu-mirror",
- "generated": "2026-12-28 10:26:55 UTC",
- "generated_unix": 1798453615,
+ "generated": "2026-12-28 10:36:55 UTC",
+ "generated_unix": 1798454215,
  "practice_only": true,
  "note": "Paper (practice) copies only. No wallet keys, no account, no real orders on this server.",
  "ranked_by": "current profit % (best first); copies not started yet after those; stopped or failed services last",
@@ -20,14 +20,14 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 10:26:57",
-   "last_update_unix": 1798453617,
-   "age_s": -1,
+   "last_update": "2026-12-28 10:36:56",
+   "last_update_unix": 1798454216,
+   "age_s": 0,
    "stale": false,
    "start_usd": 1000.0,
-   "equity": 945.27,
-   "profit_usd": -54.73,
-   "profit_pct": -5.473,
+   "equity": 939.23,
+   "profit_usd": -60.77,
+   "profit_pct": -6.077,
    "fees_paid": 2.4241,
    "realized": -8.3355,
    "gross_usd": 2802.69,
@@ -45,13 +45,13 @@
      "leverage": 10
     }
    ],
-   "sync_status": "degraded: book unavailable, leader unavailable",
+   "sync_status": "degraded: book unavailable",
    "bot_stopped": false,
    "weight_per_min": null,
    "ceiling_per_min": null,
    "peak_equity": 1000.0,
-   "drawdown_now_pct": 5.47,
-   "max_drawdown_pct": 5.82,
+   "drawdown_now_pct": 6.08,
+   "max_drawdown_pct": 6.08,
    "passed_25": null,
    "rank": 1,
    "rank_group": "trading"
@@ -70,9 +70,9 @@
    "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
    "has_status": true,
    "version": "5.11.20",
-   "last_update": "2026-12-28 10:26:56",
-   "last_update_unix": 1798453616,
-   "age_s": 0,
+   "last_update": "2026-12-28 10:36:52",
+   "last_update_unix": 1798454212,
+   "age_s": 3,
    "stale": false,
    "start_usd": 1000.0,
    "equity": 1000.0,
@@ -99,6 +99,48 @@
    "rank_group": "not started"
   },
   {
+   "id": "DE",
+   "label": "DE  b114 #18 FAST, HIGH RISK graded 28 Dec: 90d +458 pct, 30d +136 pct, fall 34 pct; added in the hourly check",
+   "name": "b114 #18 FAST, HIGH RISK graded 28 Dec: 90d +458 pct, 30d +136 pct, fall 34 pct; added in the hourly check (practice, like live)",
+   "service": "practice-b114-live",
+   "service_state": "active",
+   "service_up": true,
+   "service_enabled": true,
+   "leader": "0xb1144b528de96a14d44829e40b30a5f2eec3a248",
+   "copy_mode": "fills",
+   "role": "watch",
+   "code_sha256": "7dc773c9a5723c34c055e9e27b14f0d5035f52c5638be13d89e22cc0c043e6df",
+   "has_status": true,
+   "version": "5.11.20",
+   "last_update": "2026-12-28 10:36:47",
+   "last_update_unix": 1798454207,
+   "age_s": 8,
+   "stale": false,
+   "start_usd": 1000.0,
+   "equity": 1000.0,
+   "profit_usd": 0.0,
+   "profit_pct": 0.0,
+   "fees_paid": 0.0,
+   "realized": 0.0,
+   "gross_usd": 0.0,
+   "fills": 0,
+   "fills_maker": 0,
+   "fills_taker": 0,
+   "maker_share_pct": null,
+   "open_positions": 0,
+   "positions": [],
+   "sync_status": "degraded: leader unavailable",
+   "bot_stopped": false,
+   "weight_per_min": null,
+   "ceiling_per_min": null,
+   "peak_equity": 1000.0,
+   "drawdown_now_pct": 0.0,
+   "max_drawdown_pct": 0.0,
+   "passed_25": null,
+   "rank": 3,
+   "rank_group": "not started"
+  },
+  {
    "id": "DP",
    "label": "DP  fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 28 Dec: 90d +986 pct, 30d +4 pct, fall 43 pct; copied since 30 Nov; last copy trade 410 h ago; since copied: copy unknown vs trader +6 pct",
    "name": "fcac owner pick, size 1 (practice: no stop, a 25 pct fall is only noted); #- no longer passes 28 Dec: 90d +986 pct, 30d +4 pct, fall 43 pct; copied since 30 Nov; last copy trade 410 h ago; since copied: copy unknown vs trader +6 pct (practice, like live)",
@@ -115,7 +157,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 3,
+   "rank": 4,
    "rank_group": "stopped/failed"
   },
   {
@@ -135,7 +177,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 4,
+   "rank": 5,
    "rank_group": "stopped/failed"
   },
   {
@@ -155,7 +197,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 5,
+   "rank": 6,
    "rank_group": "stopped/failed"
   },
   {
@@ -175,7 +217,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 6,
+   "rank": 7,
    "rank_group": "stopped/failed"
   },
   {
@@ -195,7 +237,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 7,
+   "rank": 8,
    "rank_group": "stopped/failed"
   },
   {
@@ -215,7 +257,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 8,
+   "rank": 9,
    "rank_group": "stopped/failed"
   },
   {
@@ -235,7 +277,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 9,
+   "rank": 10,
    "rank_group": "stopped/failed"
   },
   {
@@ -255,7 +297,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 10,
+   "rank": 11,
    "rank_group": "stopped/failed"
   },
   {
@@ -275,7 +317,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 11,
+   "rank": 12,
    "rank_group": "stopped/failed"
   },
   {
@@ -295,7 +337,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 12,
+   "rank": 13,
    "rank_group": "stopped/failed"
   },
   {
@@ -315,7 +357,7 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 13,
+   "rank": 14,
    "rank_group": "stopped/failed"
   },
   {
@@ -335,15 +377,22 @@
    "age_s": null,
    "stale": true,
    "note": "no numbers yet (starting up)",
-   "rank": 14,
+   "rank": 15,
    "rank_group": "stopped/failed"
   }
  ],
  "rotation": {
   "last_run": "2026-12-28T03:01:18Z",
   "ok": true,
-  "copies": 14,
+  "copies": 15,
   "changes": [
+   {
+    "action": "added",
+    "copy": "DE",
+    "leader": "0xb1144b528de96a14d44829e40b30a5f2eec3a248",
+    "kind": "GRADE F",
+    "why": "#18 FAST, HIGH RISK graded 28 Dec: 90d +458 pct, 30d +136 pct, fall 34 pct; added in the hourly check"
+   },
    {
     "action": "added",
     "copy": "DD",
@@ -373,5 +422,5 @@
   ],
   "error": null
  },
- "pushed_at": "2026-12-28T10:27:11Z"
+ "pushed_at": "2026-12-28T10:37:12Z"
 }
